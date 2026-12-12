@@ -1,55 +1,55 @@
 company,board,open_jobs,new_us_jobs,note
-All companies,,7728,404,run 2026-12-11
-AbbVie,smartrecruiters,1349,66,
-Adobe,workday,,,Failed 9 days in a row
-Airbnb,greenhouse,179,1,
-ALSO,ashby,18,0,
+All companies,,7561,357,run 2026-12-12
+AbbVie,smartrecruiters,1319,47,
+Adobe,workday,,,Failed 10 days in a row
+Airbnb,greenhouse,179,2,
+ALSO,ashby,17,0,
 Alvarez & Marsal,not_yet,,,Own careers site; no reader built yet
-Amazon,amazon,256,15,
-Apple,apple,96,57,
-Bain Capital,workday,28,0,
-Base Power,ashby,205,4,
-BCG,eightfold_v2,10,0,
-bp,workday,,,Failed 9 days in a row
+Amazon,amazon,145,14,
+Apple,apple,75,47,
+Bain Capital,workday,,,Failed today
+Base Power,ashby,210,5,
+BCG,eightfold_v2,20,2,
+bp,workday,,,Failed 10 days in a row
 Broccoli,ashby,19,0,
 Brooks Running,lever,5,0,
 CADDi,workable,27,0,
-Capital One,workday,33,0,
-Cox Enterprises,workday,,,Failed 9 days in a row
-Crowe,workday,161,4,
-DoorDash,greenhouse,405,5,
-Fictiv,greenhouse,100,0,
-Flexport,greenhouse,225,4,
-Form Energy,ashby,185,2,
+Capital One,workday,33,2,
+Cox Enterprises,workday,,,Failed 10 days in a row
+Crowe,workday,162,0,
+DoorDash,greenhouse,401,6,
+Fictiv,greenhouse,99,0,
+Flexport,greenhouse,227,1,
+Form Energy,ashby,178,0,
 Formic,greenhouse,73,0,
-Fortune Brands,smartrecruiters,133,2,
-Google,google,120,77,
-Intuitive,smartrecruiters,497,22,
-Invenergy,workday,,,Failed 9 days in a row
+Fortune Brands,smartrecruiters,137,9,
+Google,google,120,72,
+Intuitive,smartrecruiters,508,29,
+Invenergy,workday,,,Failed 10 days in a row
 It's Electric,workable,2,0,
-ITW,workday,,,Failed 9 days in a row
-Kraft Heinz,eightfold,40,22,
-LEGO Group,workday,,,Failed 9 days in a row
-Mars,workday,,,Failed 9 days in a row
+ITW,workday,,,Failed 10 days in a row
+Kraft Heinz,eightfold,20,3,
+LEGO Group,workday,,,Failed 10 days in a row
+Mars,workday,,,Failed 10 days in a row
 McKinsey,not_yet,,,Own careers site; no reader built yet
 mHUB,not_yet,,,Own careers site; no reader built yet
-Microsoft,eightfold,69,49,
+Microsoft,eightfold,70,53,
 Mutares,teamtailor,25,0,
-OpenAI,ashby,902,20,
-Oura,greenhouse,107,3,
-Pure Storage,greenhouse,453,8,
-PwC,workday,,,Failed 9 days in a row
-Quince,greenhouse,146,2,
-Rivian,jibe,200,16,
+OpenAI,ashby,905,9,
+Oura,greenhouse,107,1,
+Pure Storage,greenhouse,454,7,
+PwC,workday,,,Failed 10 days in a row
+Quince,greenhouse,146,1,
+Rivian,jibe,200,13,
 S&C Electric,oracle,50,1,
-Samsara,greenhouse,309,0,
+Samsara,greenhouse,314,3,
 Specter,ashby,36,0,
-Standard Bots,ashby,24,1,
-Starbucks,eightfold,30,11,
-Stripe,greenhouse,726,5,
-Tempus AI,workday,,,Failed 9 days in a row
+Standard Bots,ashby,22,0,
+Starbucks,eightfold,30,10,
+Stripe,greenhouse,734,6,
+Tempus AI,workday,,,Failed 10 days in a row
 Tesla,not_yet,,,Own careers site; no reader built yet
-Tyba,ashby,4,0,
-UL Solutions,oracle,50,2,
-Via,greenhouse,178,2,
-Zoox,lever,253,3,
+Tyba,ashby,3,0,
+UL Solutions,oracle,50,8,
+Via,greenhouse,180,1,
+Zoox,lever,259,5,
