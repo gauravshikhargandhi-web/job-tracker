@@ -2982,6 +2982,7 @@ AbbVie:sr3743990017057712,AbbVie,"Senior Medical Director, Clinical Development 
 AbbVie:sr3743990017058616,AbbVie,"Senior Medical Director, Clinical Development Neuroscience",2026-11-24,2026-11-24
 AbbVie:sr3743990016952266,AbbVie,"Senior Medical Director, Early Pipeline Immunology, GPS",2026-11-18,2026-11-19
 AbbVie:sr3743990017169996,AbbVie,"Senior Medical Director, Early Pipeline Immunology, GPS",2026-12-01,2026-12-02
+AbbVie:sr3743990017414996,AbbVie,"Senior Medical Director, Eye Care Clinical Development",2026-12-14,2026-12-14
 AbbVie:sr3743990016261021,AbbVie,"Senior Medical Director, Immunology Clinical Development - Rheumatology",2026-10-20,2026-10-21
 AbbVie:sr3743990016261348,AbbVie,"Senior Medical Director, Immunology Clinical Development - Rheumatology",2026-10-20,2026-10-21
 AbbVie:sr3743990014972056,AbbVie,"Senior Medical Director, Immunology, Global Patient Safety",2026-09-01,2026-10-14
@@ -8469,6 +8470,7 @@ Apple:ap200698528,Apple,Hardware  System Design Electrical Engineer - iPhone Dev
 Apple:ap200689106,Apple,Hardware Design Engineer,2026-10-16,2026-10-17
 Apple:ap200689115,Apple,Hardware Design Engineer,2026-10-16,2026-10-17
 Apple:ap200691711,Apple,Hardware Development,2026-11-05,2026-11-06
+Apple:ap200699387,Apple,Hardware Engineering Program Manager (HW EPM),2026-12-14,2026-12-14
 Apple:ap200689815,Apple,Hardware Polymers Materials Engineering Manager,2026-10-16,2026-10-17
 Apple:ap200694114,Apple,Hardware Product Design Engineer - Mac,2026-11-09,2026-11-09
 Apple:ap200684228,Apple,Hardware Reliability Engineer - Mac System Reliability,2026-11-13,2026-11-14
@@ -9767,6 +9769,7 @@ Apple:ap200692700,Apple,US-Genius Admin,2026-10-30,2026-10-31
 Apple:ap200693853,Apple,US-Genius Admin,2026-11-06,2026-11-06
 Apple:ap200697236,Apple,US-Genius Admin,2026-12-01,2026-12-02
 Apple:ap200678420,Apple,US-Lead,2026-10-30,2026-10-31
+Apple:ap200679009,Apple,US-Lead,2026-12-13,2026-12-14
 Apple:ap200681822,Apple,US-Lead,2026-11-02,2026-11-03
 Apple:ap200686386,Apple,US-Lead,2026-10-29,2026-10-30
 Apple:ap200689791,Apple,US-Lead,2026-10-21,2026-10-22
@@ -40232,6 +40235,7 @@ Microsoft:ef1970393557004814,Microsoft,Software Engineer - Forward Deployed Engi
 Microsoft:ef1970393557027406,Microsoft,Software Engineer - Forward Deployed Engineer,2026-10-16,2026-10-17
 Microsoft:ef1970393557073410,Microsoft,Software Engineer - MBO,2026-11-14,2026-11-14
 Microsoft:ef1970393557045558,Microsoft,Software Engineer - Red Team,2026-12-03,2026-12-03
+Microsoft:ef1970393557136543,Microsoft,Software Engineer - Red Team,2026-12-13,2026-12-14
 Microsoft:ef1970393556986124,Microsoft,Software Engineer 2,2026-11-03,2026-11-03
 Microsoft:ef1970393557004889,Microsoft,Software Engineer 2 - CoreAI,2026-11-12,2026-11-12
 Microsoft:ef1970393557054056,Microsoft,Software Engineer 2 - CoreAI,2026-11-06,2026-11-06
@@ -42687,6 +42691,7 @@ OpenAI:ab5db54c88-2ff4-4a2e-98e2-68439d59e3df,OpenAI,Applied AI Architect (Brazi
 OpenAI:ab57cfe1d3-27b6-4761-909c-fec7829e9227,OpenAI,Applied AI Architect - Tokyo,2026-05-15,2026-10-14
 OpenAI:ab7ad26793-3f0d-4336-91e8-1aaf800cfdae,OpenAI,"Applied AI Architect, Cyber",2026-12-01,2026-12-02
 OpenAI:ab97e3df39-8a0b-493d-8cc4-c35e01491516,OpenAI,"Applied AI Architect, Cyber",2026-11-10,2026-11-11
+OpenAI:abf9c0b8a4-d62f-417d-9650-9cb36dd18ed2,OpenAI,"Applied AI Architect, Cyber | Korea",2026-12-14,2026-12-14
 OpenAI:ab11aaa7ee-21b6-431f-99b1-42c4b830949e,OpenAI,"Applied AI Architect, Digital Natives",2026-06-02,2026-10-14
 OpenAI:ab3a64da1c-bf29-4e52-baa3-a8f35f16ff74,OpenAI,"Applied AI Architect, Digital Natives",2026-02-04,2026-10-14
 OpenAI:ab56fceb8e-589b-410e-8b21-24f9945ccb9d,OpenAI,"Applied AI Architect, Digital Natives (Strategics)",2026-02-04,2026-10-14
@@ -43285,6 +43290,7 @@ OpenAI:abba2ead69-d118-4a91-a4d7-c880d17fa7f9,OpenAI,"Manager, Applied AI Engine
 OpenAI:ab6af8c527-2ac7-4a17-8f4b-e8450eae2a85,OpenAI,"Manager, Applied AI Engineering (SMB & Mid-Market)",2026-12-02,2026-12-02
 OpenAI:ab7bdb15f0-1e3b-4352-b948-47fb35f25d71,OpenAI,"Manager, Applied AI Engineering (Startups)",2026-08-31,2026-10-14
 OpenAI:ab8ac9a248-4069-45cc-a00e-82f22f1e7ed2,OpenAI,"Manager, Cyber - Applied AI Architect",2026-10-21,2026-10-22
+OpenAI:abeb0fb75f-82f0-4906-a815-c32f3d22ad95,OpenAI,"Manager, Cyber - Applied AI Architect",2026-12-14,2026-12-14
 OpenAI:ab019170f9-ae56-49fc-8450-f505d39180bb,OpenAI,"Manager, Data Engineering, Trust & Safety",2026-11-20,2026-11-20
 OpenAI:ab1a17baf0-8b00-4020-acfa-fd530f20881f,OpenAI,"Manager, Delivery Leads - NYC",2026-11-19,2026-11-20
 OpenAI:aba1f5372d-a912-479d-8d12-7fc22298083d,OpenAI,"Manager, Delivery Leads - San Francisco",2026-11-19,2026-11-20
@@ -44455,6 +44461,7 @@ Pure Storage:gh8418923,Pure Storage,Lifecycle Value Manager (Japanese speaking),
 Pure Storage:gh8405085,Pure Storage,"Lifecycle Value Manager, Australia",2026-12-09,2026-12-10
 Pure Storage:gh8338899,Pure Storage,"Lifecycle Value Manager, Germany",2026-11-13,2026-11-13
 Pure Storage:gh8338915,Pure Storage,"Lifecycle Value Manager, Germany",2026-11-13,2026-11-13
+Pure Storage:gh8405110,Pure Storage,"Lifecycle Value Manager, Singapore",2026-12-13,2026-12-14
 Pure Storage:gh6676814,Pure Storage,Linux Kernel Software Engineer - Systems Engineering,2025-03-06,2026-10-14
 Pure Storage:gh8214712,Pure Storage,Linux Kernel Software Engineer - Systems Engineering,2026-09-21,2026-10-14
 Pure Storage:gh8347714,Pure Storage,"M&A Integration - Project Manager, HR Technology",2026-11-16,2026-11-16
@@ -48364,11 +48371,13 @@ Starbucks:ef481082052383,Starbucks,"barista - Store# 05692, 17TH & EL CAMINO REA
 Starbucks:ef481082052458,Starbucks,"barista - Store# 05693, EUREKA & STUART",2026-11-22,2026-11-23
 Starbucks:ef481081306333,Starbucks,"barista - Store# 05704, TUSTIN & MEATS",2026-10-13,2026-10-15
 Starbucks:ef481081761565,Starbucks,"barista - Store# 05707, POWPOWAY RD. & COMMUNITY RD.",2026-11-07,2026-11-08
+Starbucks:ef481082400272,Starbucks,"barista - Store# 05720, 190TH & ANZA",2026-12-12,2026-12-14
 Starbucks:ef481082052258,Starbucks,"barista - Store# 05721, LONG BEACH BLVD & WILLOW",2026-11-22,2026-11-23
 Starbucks:ef481082052284,Starbucks,"barista - Store# 05743, MIRAMAR & PRODUCTION",2026-11-22,2026-11-23
 Starbucks:ef481081395405,Starbucks,"barista - Store# 05749, ALICIA & BENTLEY",2026-10-20,2026-10-22
 Starbucks:ef481081395336,Starbucks,"barista - Store# 05781, 500 THE MARKETPLACE",2026-10-20,2026-10-22
 Starbucks:ef481081812241,Starbucks,"barista - Store# 05823, HARBOR & ORANGETHORPE",2026-11-10,2026-11-11
+Starbucks:ef481082400182,Starbucks,"barista - Store# 05839, VICTORY & COLDWATER",2026-12-12,2026-12-14
 Starbucks:ef481081910152,Starbucks,"barista - Store# 05840, ROSECRANS & ISIS, HAWTHORNE",2026-11-16,2026-11-17
 Starbucks:ef481081469351,Starbucks,"barista - Store# 05855, VINE ST & HEALDSBURG",2026-10-24,2026-10-26
 Starbucks:ef481081931959,Starbucks,"barista - Store# 05856, LINCOLN & BENICIA DT",2026-11-17,2026-11-18
@@ -48659,6 +48668,7 @@ Starbucks:ef481082091356,Starbucks,"barista - Store# 08971, ALAMEDA & DOWNING",2
 Starbucks:ef481082289112,Starbucks,"barista - Store# 08973, OLD SEWARD & DIMOND",2026-12-07,2026-12-08
 Starbucks:ef481082091795,Starbucks,"barista - Store# 08980, COFFEE & FLOYD",2026-11-24,2026-11-25
 Starbucks:ef481082246927,Starbucks,"barista - Store# 08988, STATION LANDING",2026-12-03,2026-12-04
+Starbucks:ef481082400277,Starbucks,"barista - Store# 08990, EUBANK & CANDELARIA",2026-12-12,2026-12-14
 Starbucks:ef481082092964,Starbucks,"barista - Store# 08992, 54TH & BROADWAY",2026-11-24,2026-11-25
 Starbucks:ef481082012720,Starbucks,"barista - Store# 09213, 565 CLAY ST (MONTGOMERY)",2026-11-21,2026-11-22
 Starbucks:ef481082092844,Starbucks,"barista - Store# 09253, SAN DIMAS & BONITA",2026-11-24,2026-11-25
@@ -50514,6 +50524,7 @@ Starbucks:ef481081892458,Starbucks,"shift supervisor - Store# 02239, PICK UP - L
 Starbucks:ef481082051968,Starbucks,"shift supervisor - Store# 02247, 55 EAST JACKSON",2026-11-22,2026-11-23
 Starbucks:ef481082330857,Starbucks,"shift supervisor - Store# 02279, Army Trail & Bloomingdale",2026-12-08,2026-12-10
 Starbucks:ef481082330992,Starbucks,"shift supervisor - Store# 02297, CEDAR RD. & WARRENSVILLE CENTER RD.",2026-12-08,2026-12-10
+Starbucks:ef481082400092,Starbucks,"shift supervisor - Store# 02304, OLIVE & CRAIG",2026-12-12,2026-12-14
 Starbucks:ef481081738877,Starbucks,"shift supervisor - Store# 02360, FASHION MALL AT KEYSTONE",2026-11-05,2026-11-06
 Starbucks:ef481082330895,Starbucks,"shift supervisor - Store# 02379, CLAYTON",2026-12-08,2026-12-10
 Starbucks:ef481081892437,Starbucks,"shift supervisor - Store# 02390, WEST SIXTH STREET",2026-11-15,2026-11-16
@@ -50547,6 +50558,8 @@ Starbucks:ef481082250422,Starbucks,"shift supervisor - Store# 02943, SHIELDS & H
 Starbucks:ef481081629587,Starbucks,"shift supervisor - Store# 02975, DELTA & GREEN ACRES",2026-10-31,2026-11-02
 Starbucks:ef481081761554,Starbucks,"shift supervisor - Store# 02978, LEE TREVINO & MONTWOOD",2026-11-07,2026-11-08
 Starbucks:ef481082052546,Starbucks,"shift supervisor - Store# 03209, IRONWOOD SQUARE",2026-11-22,2026-11-23
+Starbucks:ef481082400262,Starbucks,"shift supervisor - Store# 03217, BURIEN",2026-12-12,2026-12-14
+Starbucks:ef481082400186,Starbucks,"shift supervisor - Store# 03256, MURPHY'S CORNER",2026-12-12,2026-12-14
 Starbucks:ef481081852905,Starbucks,"shift supervisor - Store# 03282, KENMORE SQUARE",2026-11-12,2026-11-13
 Starbucks:ef481082289178,Starbucks,"shift supervisor - Store# 03321, 88TH & 36TH - MARYSVILLE",2026-12-07,2026-12-08
 Starbucks:ef481082052593,Starbucks,"shift supervisor - Store# 03364, SOUTHCENTER MALL CENTER",2026-11-22,2026-11-23
@@ -50566,11 +50579,13 @@ Starbucks:ef481082051907,Starbucks,"shift supervisor - Store# 05317, ARROW & LON
 Starbucks:ef481081931911,Starbucks,"shift supervisor - Store# 05323, BLOSSOM HILL PAVILION",2026-11-17,2026-11-18
 Starbucks:ef481081877318,Starbucks,"shift supervisor - Store# 05326, 7th St & Willetta, Phoenix",2026-11-14,2026-11-15
 Starbucks:ef481082051972,Starbucks,"shift supervisor - Store# 05355, GALENA JUNCTION",2026-11-22,2026-11-23
+Starbucks:ef481082400058,Starbucks,"shift supervisor - Store# 05370, IOWA & UNIVERSITY",2026-12-12,2026-12-14
 Starbucks:ef481081931981,Starbucks,"shift supervisor - Store# 05420, REDWOOD SHORES",2026-11-17,2026-11-18
 Starbucks:ef481081892440,Starbucks,"shift supervisor - Store# 05421, SCOTTSDALE & PINNACLE PEAK",2026-11-15,2026-11-16
 Starbucks:ef481081487294,Starbucks,"shift supervisor - Store# 05430, 300 S. EL CAMINO REAL",2026-10-25,2026-10-27
 Starbucks:ef481082092568,Starbucks,"shift supervisor - Store# 05454, CARLSBAD PREMIUM OUTLETS",2026-11-24,2026-11-25
 Starbucks:ef481082052239,Starbucks,"shift supervisor - Store# 05473, HUNTINGTON & BUENA VISTA",2026-11-22,2026-11-23
+Starbucks:ef481082400193,Starbucks,"shift supervisor - Store# 05494, BROXTON & WEYBURN",2026-12-12,2026-12-14
 Starbucks:ef481082052296,Starbucks,"shift supervisor - Store# 05497, DOWNTOWN ARCADIA",2026-11-22,2026-11-23
 Starbucks:ef481081892452,Starbucks,"shift supervisor - Store# 05537, KIETZKE & S. VIRGINIA",2026-11-15,2026-11-16
 Starbucks:ef481082052345,Starbucks,"shift supervisor - Store# 05562, PCH & TRANCAS CANYON RD.",2026-11-22,2026-11-23
@@ -50584,7 +50599,9 @@ Starbucks:ef481082052288,Starbucks,"shift supervisor - Store# 05650, CANDLEWOOD 
 Starbucks:ef481082052249,Starbucks,"shift supervisor - Store# 05693, EUREKA & STUART",2026-11-22,2026-11-23
 Starbucks:ef481081738795,Starbucks,"shift supervisor - Store# 05703, KERN STREET @ N STREET",2026-11-05,2026-11-06
 Starbucks:ef481081932067,Starbucks,"shift supervisor - Store# 05709, CENTRE CITY & FELICITA PKWY",2026-11-17,2026-11-18
+Starbucks:ef481082400243,Starbucks,"shift supervisor - Store# 05711, VINTAGE & ROWLAND",2026-12-12,2026-12-14
 Starbucks:ef481081738734,Starbucks,"shift supervisor - Store# 05751, FRUITVALE & I-880",2026-11-05,2026-11-06
+Starbucks:ef481082400197,Starbucks,"shift supervisor - Store# 05767, EL CAMINO REAL & LA COSTA",2026-12-12,2026-12-14
 Starbucks:ef481082092790,Starbucks,"shift supervisor - Store# 05778, SONOMA HIGHWAY & PASTA ALLEY",2026-11-24,2026-11-25
 Starbucks:ef481082052687,Starbucks,"shift supervisor - Store# 05885, BROADWAY AND H STREET",2026-11-22,2026-11-23
 Starbucks:ef481081738702,Starbucks,"shift supervisor - Store# 05892, BRADSHAW AND OLD PLACERVILLE",2026-11-05,2026-11-06
@@ -55139,6 +55156,7 @@ UL Solutions:or11231,UL Solutions,"Sales Executive, TIC",2026-10-15,2026-10-15
 UL Solutions:or11235,UL Solutions,"Sales Executive, TIC",2026-10-27,2026-10-28
 UL Solutions:or11263,UL Solutions,"Sales Executive, TIC",2026-10-16,2026-10-16
 UL Solutions:or11672,UL Solutions,"Sales Executive, TIC",2026-12-04,2026-12-04
+UL Solutions:or11679,UL Solutions,"Sales Executive, TIC",2026-12-14,2026-12-14
 UL Solutions:or11406,UL Solutions,"Sales Executive, TIC - 医疗器械",2026-11-04,2026-11-04
 UL Solutions:or11403,UL Solutions,"Sales Executive, TIC, Energy",2026-11-03,2026-11-04
 UL Solutions:or11461,UL Solutions,"Sales Executive, Testing Services - Consumer Medical Technologies",2026-11-06,2026-11-07
@@ -55211,6 +55229,7 @@ UL Solutions:or11559,UL Solutions,"Senior Laboratory Technician-Fairfax, VA",202
 UL Solutions:or11284,UL Solutions,Senior Manager Industry Marketing,2026-11-10,2026-11-11
 UL Solutions:or11041,UL Solutions,Senior Medical Device Cybersecurity Specialist – EU Regulations,2026-11-02,2026-11-03
 UL Solutions:or10751,UL Solutions,Senior Paralegal,2026-10-16,2026-10-16
+UL Solutions:or11716,UL Solutions,Senior Payroll Coordinator,2026-12-14,2026-12-14
 UL Solutions:or11612,UL Solutions,"Senior Platform Engineer, Data Platforms",2026-12-02,2026-12-02
 UL Solutions:or11021,UL Solutions,Senior Product/Service Specialist,2026-10-09,2026-10-16
 UL Solutions:or11585,UL Solutions,Senior Product/Service Specialist - Global Market Access,2026-11-30,2026-12-01
