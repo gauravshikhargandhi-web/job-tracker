@@ -1774,6 +1774,9 @@ AbbVie:sr3743990016421024,AbbVie,"MSL / Senior MSL I, Gynecologic Oncology (Texa
 AbbVie:sr3743990016421326,AbbVie,"MSL / Senior MSL I, Gynecologic Oncology (Texas)",2026-10-26,2026-10-27
 AbbVie:sr3743990015286966,AbbVie,"MSL / Sr. MSL I Immunology, Psoriatic Diseases (Northern Ohio)",2026-09-15,2026-10-14
 AbbVie:sr3743990015287006,AbbVie,"MSL / Sr. MSL I Immunology, Psoriatic Diseases (Northern Ohio)",2026-09-15,2026-10-14
+AbbVie:sr3743990017551196,AbbVie,"MSL / Sr. MSL I Oncology, Lung Cancer (DC, DE, MD, PA, VA, WV)",2026-12-19,2026-12-20
+AbbVie:sr3743990017551236,AbbVie,"MSL / Sr. MSL I Oncology, Lung Cancer (DC, DE, MD, PA, VA, WV)",2026-12-19,2026-12-20
+AbbVie:sr3743990017551276,AbbVie,"MSL / Sr. MSL I Oncology, Lung Cancer (DC, DE, MD, PA, VA, WV)",2026-12-19,2026-12-20
 AbbVie:sr3743990016156736,AbbVie,"MSL Field Medical Director, Oncology - Northeast",2026-10-15,2026-10-16
 AbbVie:sr3743990016156846,AbbVie,"MSL Field Medical Director, Oncology - Northeast",2026-10-15,2026-10-16
 AbbVie:sr3743990016156916,AbbVie,"MSL Field Medical Director, Oncology - Northeast",2026-10-15,2026-10-16
@@ -3079,6 +3082,7 @@ AbbVie:sr3743990016572976,AbbVie,"Senior Manager, Electrical",2026-11-02,2026-11
 AbbVie:sr3743990016480246,AbbVie,"Senior Manager, Field Tools & Analytics, Oncology",2026-10-28,2026-10-29
 AbbVie:sr3743990016539236,AbbVie,"Senior Manager, Field Tools & Analytics, Oncology",2026-10-30,2026-10-31
 AbbVie:sr3743990016920281,AbbVie,"Senior Manager, HEOR Strategy, Dermatology",2026-11-17,2026-11-18
+AbbVie:sr3743990017552109,AbbVie,"Senior Manager, HEOR Strategy, Therapeutic Neurotoxins",2026-12-20,2026-12-20
 AbbVie:sr3743990016572676,AbbVie,"Senior Manager, HVAC",2026-11-02,2026-11-03
 AbbVie:sr3743990016978211,AbbVie,"Senior Manager, HVAC- Engineering",2026-11-19,2026-11-20
 AbbVie:sr3743990016472316,AbbVie,"Senior Manager, Immunology Account Executive - South Central Region",2026-10-28,2026-10-29
@@ -4841,6 +4845,7 @@ Airbnb:gh8412834,Airbnb,Senior Program Operations Manager,2026-11-30,2026-12-01
 Airbnb:gh8163221,Airbnb,Senior Programs & Business Operations Lead,2026-08-27,2026-10-14
 Airbnb:gh8377478,Airbnb,"Senior Recruiter, Commercial (12-Month Contract)",2026-11-11,2026-11-11
 Airbnb:gh8377745,Airbnb,"Senior Recruiter, Commercial (12-Month Contract)",2026-11-11,2026-11-11
+Airbnb:gh8505589,Airbnb,"Senior Reputation Manager, Japan",2026-12-20,2026-12-20
 Airbnb:gh8349121,Airbnb,Senior Risk Tools & Automation Lead,2026-11-03,2026-11-03
 Airbnb:gh8280719,Airbnb,"Senior SEO Strategy Lead (SEO, AEO, GEO)",2026-10-15,2026-10-16
 Airbnb:gh8244229,Airbnb,Senior Sales Operations Lead,2026-10-01,2026-10-14
@@ -22769,6 +22774,8 @@ Intuitive:sr744000158328809,Intuitive,Associate Category Manager,2026-10-28,2026
 Intuitive:sr744000161330649,Intuitive,Associate Category Manager,2026-11-12,2026-11-12
 Intuitive:sr744000164349526,Intuitive,Associate Category Manager,2026-11-30,2026-12-01
 Intuitive:sr744000164351959,Intuitive,Associate Category Manager,2026-11-30,2026-12-01
+Intuitive:sr744000168004679,Intuitive,Brand and Content Strategy Intern,2026-12-19,2026-12-20
+Intuitive:sr744000168004689,Intuitive,Brand and Creative Studio Editor Intern,2026-12-19,2026-12-20
 Intuitive:sr744000164898209,Intuitive,Business Operations Manager,2026-12-02,2026-12-03
 Intuitive:sr744000165336650,Intuitive,Business Process Architect,2026-12-04,2026-12-05
 Intuitive:sr744000159778665,Intuitive,Business Process Lead FP&A Transformation,2026-11-05,2026-11-05
@@ -46197,6 +46204,7 @@ Pure Storage:gh8120049,Pure Storage,Manufacturing Engineering Manager,2026-09-01
 Pure Storage:gh8394780,Pure Storage,Market Intelligence Strategist,2026-12-01,2026-12-02
 Pure Storage:gh8345505,Pure Storage,"Member Of Technical Staff, Datapath Engineering (C,C++)",2026-11-02,2026-11-03
 Pure Storage:gh8392187,Pure Storage,"Member Of Technical Staff, FA Files",2026-11-19,2026-11-19
+Pure Storage:gh8492523,Pure Storage,"Member Of Technical Staff, FlashArray",2026-12-20,2026-12-20
 Pure Storage:gh8143681,Pure Storage,"Member Of Technical Staff, Portworx - Backend Engineering Lead (Go, Kubernetes)",2026-10-28,2026-10-28
 Pure Storage:gh8394986,Pure Storage,Member of Techincal Staff - Firmware,2026-11-19,2026-11-19
 Pure Storage:gh8169024,Pure Storage,Member of Technical Staff,2026-09-02,2026-10-14
