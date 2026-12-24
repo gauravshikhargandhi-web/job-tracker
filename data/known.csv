@@ -620,6 +620,10 @@ AbbVie:sr3743990016886626,AbbVie,"Associate Director, RA CMC",2026-11-16,2026-11
 AbbVie:sr3743990016893656,AbbVie,"Associate Director, RA CMC",2026-11-17,2026-11-17
 AbbVie:sr3743990017489226,AbbVie,"Associate Director, RA CMC",2026-12-16,2026-12-16
 AbbVie:sr3743990017611286,AbbVie,"Associate Director, RWE Analytics",2026-12-23,2026-12-23
+AbbVie:sr3743990017614376,AbbVie,"Associate Director, RWE Analytics",2026-12-23,2026-12-24
+AbbVie:sr3743990017614416,AbbVie,"Associate Director, RWE Analytics",2026-12-23,2026-12-24
+AbbVie:sr3743990017614446,AbbVie,"Associate Director, RWE Analytics",2026-12-23,2026-12-24
+AbbVie:sr3743990017614476,AbbVie,"Associate Director, RWE Analytics",2026-12-23,2026-12-24
 AbbVie:sr3743990017495806,AbbVie,"Associate Director, Real Estate",2026-12-16,2026-12-17
 AbbVie:sr3743990016247726,AbbVie,"Associate Director, Regional Marketing-  Northeast",2026-10-20,2026-10-20
 AbbVie:sr3743990016408236,AbbVie,"Associate Director, Regional Marketing-  Northeast",2026-10-26,2026-10-27
@@ -2856,6 +2860,7 @@ AbbVie:sr3743990015869356,AbbVie,"Scientist I, Neuroscience Molecular Imaging",2
 AbbVie:sr3743990017049806,AbbVie,"Scientist I, Sample Processing",2026-11-24,2026-11-24
 AbbVie:sr3743990017138176,AbbVie,"Scientist I, Sample Processing",2026-11-30,2026-12-01
 AbbVie:sr3743990015364310,AbbVie,Scientist I/II,2026-09-18,2026-10-14
+AbbVie:sr3743990017613886,AbbVie,Scientist I/II,2026-12-23,2026-12-24
 AbbVie:sr3743990016002527,AbbVie,Scientist I/II - Cancer Biology,2026-10-08,2026-10-14
 AbbVie:sr3743990016445436,AbbVie,Scientist II,2026-10-27,2026-10-28
 AbbVie:sr3743990016997087,AbbVie,Scientist II,2026-11-20,2026-11-20
@@ -3432,6 +3437,7 @@ AbbVie:sr3743990017018837,AbbVie,"Senior Scientist I, Engineering",2026-11-20,20
 AbbVie:sr3743990016302796,AbbVie,"Senior Scientist I, Engineering - Design Verification Engineer",2026-10-21,2026-10-22
 AbbVie:sr3743990016353666,AbbVie,"Senior Scientist I, Experimental & Systems Immunology",2026-10-22,2026-10-23
 AbbVie:sr3743990016736266,AbbVie,"Senior Scientist I, Lentiviral Engineering & In Vitro Assay Development",2026-11-09,2026-11-09
+AbbVie:sr3743990017615696,AbbVie,"Senior Scientist I, Method Development",2026-12-23,2026-12-24
 AbbVie:sr3743990016282556,AbbVie,"Senior Scientist I, Microbiology",2026-10-20,2026-10-21
 AbbVie:sr3743990016916756,AbbVie,"Senior Scientist I, Microbiology",2026-11-17,2026-11-17
 AbbVie:sr3743990017419076,AbbVie,"Senior Scientist I, RNA",2026-12-14,2026-12-15
@@ -5125,6 +5131,7 @@ Amazon:az10564602,Amazon,"2027 Research Science Internship - United States, PhD 
 Amazon:az10575069,Amazon,"3D Multimedia Developer, Data Center Learning",2026-10-09,2026-10-14
 Amazon:az10563905,Amazon,"5G NTN Payload Verification Architect, Payload Architecture Team",2026-09-29,2026-10-14
 Amazon:az10593857,Amazon,"ABM Program Manager, AI, Data & Operational Solutions, ABM Global Practice Team",2026-11-02,2026-11-03
+Amazon:az10636293,Amazon,"ACES TPM (Continuous Improvement), Amazon Leo",2026-12-23,2026-12-24
 Amazon:az10576956,Amazon,"ADC Engineer, Identity",2026-10-13,2026-10-14
 Amazon:az10573497,Amazon,"AMER Sustainability Manager, Amazon Global Real Estate and Facilities",2026-10-08,2026-10-14
 Amazon:az10573831,Amazon,"AMS Cloud Architect III, AWS Managed Services (AMS)",2026-10-08,2026-10-14
@@ -6599,6 +6606,7 @@ Amazon:az10566726,Amazon,"Program Manager, AWS Marketing, AWS Launch Operations"
 Amazon:az10619103,Amazon,"Program Manager, Ad Measurement",2026-12-02,2026-12-03
 Amazon:az10576505,Amazon,"Program Manager, Amazon Automated Reasoning",2026-10-12,2026-10-14
 Amazon:az10630485,Amazon,"Program Manager, Amazon Leo",2026-12-16,2026-12-16
+Amazon:az10631658,Amazon,"Program Manager, Amazon Leo",2026-12-23,2026-12-24
 Amazon:az10608175,Amazon,"Program Manager, Amazon Leo - Trust, Privacy and Safety",2026-11-18,2026-11-18
 Amazon:az10586812,Amazon,"Program Manager, Automation Solutions — NA (L4), Sustaining Technology Engineering (STE), GES Sustainability & Automation",2026-10-22,2026-10-23
 Amazon:az10565428,Amazon,"Program Manager, Central RME",2026-09-30,2026-10-16
@@ -6942,6 +6950,7 @@ Amazon:az10573333,Amazon,"Senior Product Manager - Technical ES, Kiro, Kiro",202
 Amazon:az10630899,Amazon,"Senior Product Manager - Technical, AFX",2026-12-18,2026-12-18
 Amazon:az10557783,Amazon,"Senior Product Manager - Technical, AWS Field Experiences",2026-09-23,2026-10-16
 Amazon:az10630900,Amazon,"Senior Product Manager - Technical, AWS Field eXperiences",2026-12-16,2026-12-16
+Amazon:az10633943,Amazon,"Senior Product Manager - Technical, AWS Forward Deployed Engineering, AWS Forward Deployed Engineering",2026-12-21,2026-12-24
 Amazon:az10633944,Amazon,"Senior Product Manager - Technical, AWS Forward Deployed Engineering, AWS Forward Deployed Engineering",2026-12-21,2026-12-22
 Amazon:az10590739,Amazon,"Senior Product Manager - Technical, AWS Identity and Access Management",2026-11-02,2026-11-03
 Amazon:az10574810,Amazon,"Senior Product Manager - Technical, AWS Investments",2026-10-09,2026-10-14
@@ -7044,6 +7053,8 @@ Amazon:az10600021,Amazon,"Senior Program Manager, Data & Insights, Hub Delivery,
 Amazon:az10600247,Amazon,"Senior Program Manager, Delivery Quality and Enforcement, Amazon Flex Service Level Standards (SLS)",2026-11-09,2026-11-09
 Amazon:az10632451,Amazon,"Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",2026-12-17,2026-12-21
 Amazon:az10634809,Amazon,"Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",2026-12-21,2026-12-22
+Amazon:az10637101,Amazon,"Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",2026-12-23,2026-12-24
+Amazon:az10637102,Amazon,"Senior Program Manager, Driver Abuse Strategy & Enforcement, Amazon Flex Service Level Standards (SLS)",2026-12-23,2026-12-24
 Amazon:az10618937,Amazon,"Senior Program Manager, Emergency Services, Leo Global Customer Operations, Leo Global Customer Operations",2026-12-02,2026-12-03
 Amazon:az10565781,Amazon,"Senior Program Manager, Flex SSD, BOSS",2026-09-30,2026-10-14
 Amazon:az10618472,Amazon,"Senior Program Manager, GMAC Finance",2026-12-04,2026-12-05
@@ -7239,6 +7250,7 @@ Amazon:az10576213,Amazon,"Senior Technical Program Manager, Leo Infrastructure E
 Amazon:az10599279,Amazon,"Senior Technical Program Manager, Leo Networking",2026-11-17,2026-11-18
 Amazon:az10579061,Amazon,"Senior Technical Program Manager, Network Engineering",2026-10-14,2026-10-14
 Amazon:az10586544,Amazon,"Senior Technical Program Manager, Network Firewall, NAT Gateway",2026-10-22,2026-10-23
+Amazon:az10637338,Amazon,"Senior Technical Program Manager, Network Operations",2026-12-24,2026-12-24
 Amazon:az10612260,Amazon,"Senior Technical Program Manager, Network Product Development",2026-11-23,2026-11-23
 Amazon:az10618315,Amazon,"Senior Technical Program Manager, Operations Engineer",2026-12-01,2026-12-02
 Amazon:az10576523,Amazon,"Senior Technical Program Manager, Partner Solutions",2026-10-12,2026-10-14
@@ -8261,6 +8273,7 @@ Amazon:az10618307,Amazon,Technical Program Manager II - AMZ10035253,2026-12-01,2
 Amazon:az10620459,Amazon,Technical Program Manager II - AMZ10141539,2026-12-03,2026-12-04
 Amazon:az10612956,Amazon,Technical Program Manager II - AMZ10563991,2026-11-24,2026-11-24
 Amazon:az10631059,Amazon,Technical Program Manager II - AMZ10593710,2026-12-16,2026-12-17
+Amazon:az10628261,Amazon,Technical Program Manager II - AMZ10593721,2026-12-14,2026-12-24
 Amazon:az10606382,Amazon,"Technical Program Manager II, AWS Availability Product Team",2026-11-16,2026-11-16
 Amazon:az10599994,Amazon,"Technical Program Manager II, AWS DC Central Operations - Capacity Optimization",2026-11-09,2026-11-09
 Amazon:az10606377,Amazon,"Technical Program Manager II, Compliance Automation and Tooling",2026-11-16,2026-11-16
@@ -8386,6 +8399,7 @@ Apple:ap200698859,Apple,5G/4G Physical Layer Firmware Verification and Integrati
 Apple:ap200698869,Apple,5G/4G Physical Layer Firmware Verification and Integration Engineer,2026-12-09,2026-12-10
 Apple:ap200693760,Apple,AC-DC Power Design Engineer,2026-11-06,2026-11-06
 Apple:ap200692523,Apple,AI Application Engineer,2026-10-29,2026-10-30
+Apple:ap200702820,Apple,AI Application Engineer,2026-12-23,2026-12-24
 Apple:ap200695298,Apple,"AI Applied Scientist, AI Evaluation Science",2026-11-16,2026-11-16
 Apple:ap200692275,Apple,"AI Data Program Manager, Marcom",2026-10-30,2026-10-31
 Apple:ap200697269,Apple,AI Engineer – Algorithm Evaluation & Agentic Systems,2026-12-01,2026-12-02
@@ -8450,6 +8464,7 @@ Apple:ap200700430,Apple,AIML Resident - Siri Speech,2026-12-16,2026-12-16
 Apple:ap200699228,Apple,AIML Search Architect - Services Special Projects,2026-12-12,2026-12-12
 Apple:ap200693736,Apple,AIOps Software Engineer - Strategic Data Solutions,2026-11-12,2026-11-12
 Apple:ap200664206,Apple,AMP Engineering Program Manager - Strategic Data Solutions,2026-12-08,2026-12-08
+Apple:ap200698822,Apple,AMR Channel Marketing Lead - Worldwide Beats Channel Sales,2026-12-23,2026-12-24
 Apple:ap200677136,Apple,AMR Ops Supply Chain Operations Rotation,2026-11-09,2026-11-09
 Apple:ap200694572,Apple,AMR Regional Crisis Manager,2026-11-16,2026-11-16
 Apple:ap200694936,Apple,"AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software",2026-11-13,2026-11-14
@@ -8623,6 +8638,7 @@ Apple:ap200668017,Apple,Battery Management Systems - Electrical Engineer,2026-12
 Apple:ap200692329,Apple,Battery Management Systems - Electrical Engineer,2026-10-29,2026-10-30
 Apple:ap200692331,Apple,Battery Management Systems - Electrical Engineer,2026-10-29,2026-10-30
 Apple:ap200697114,Apple,Battery Management Systems - Engineering Program Manager,2026-11-30,2026-12-01
+Apple:ap200698034,Apple,Battery Management Systems IC Engineer,2026-12-23,2026-12-24
 Apple:ap200695299,Apple,Battery Modeling Engineer,2026-11-17,2026-11-17
 Apple:ap200693517,Apple,Battery Modeling and Algorithm Engineer,2026-11-11,2026-11-11
 Apple:ap200695295,Apple,Battery Modeling and Algorithm Engineer,2026-11-17,2026-11-18
@@ -8777,6 +8793,7 @@ Apple:ap200699196,Apple,"Community Specialist, Channel Retail",2026-12-11,2026-1
 Apple:ap200699382,Apple,"Community Specialist, Channel Retail",2026-12-11,2026-12-12
 Apple:ap200699637,Apple,"Community Specialist, Channel Retail",2026-12-14,2026-12-15
 Apple:ap200699642,Apple,"Community Specialist, Channel Retail",2026-12-15,2026-12-16
+Apple:ap200702571,Apple,"Community Specialist, Channel Retail",2026-12-24,2026-12-24
 Apple:ap200693696,Apple,Compensation Compliance & Administration Lead- Senior Program Manager,2026-11-13,2026-11-13
 Apple:ap200681567,Apple,Compiler Circuit Designer,2026-12-04,2026-12-04
 Apple:ap200600679,Apple,Component Engineer,2026-11-03,2026-11-04
@@ -9087,6 +9104,7 @@ Apple:ap200699657,Apple,FEA Engineer,2026-12-14,2026-12-15
 Apple:ap200687103,Apple,Facilities Building Manager,2026-10-14,2026-10-15
 Apple:ap200689635,Apple,Facilities Building Manager,2026-10-30,2026-10-31
 Apple:ap200694594,Apple,Facilities Building Manager,2026-12-03,2026-12-03
+Apple:ap200699870,Apple,Facilities Service Lead,2026-12-24,2026-12-24
 Apple:ap200684400,Apple,"Field Engineering Leader, US",2026-12-15,2026-12-15
 Apple:ap200698903,Apple,"Field Marketer,  Apple Ads",2026-12-09,2026-12-10
 Apple:ap200699591,Apple,File Systems Software Engineer,2026-12-14,2026-12-15
@@ -9230,6 +9248,7 @@ Apple:ap200693257,Apple,Health Partnership Manager,2026-11-18,2026-11-18
 Apple:ap200694134,Apple,Health Research Data Engineer,2026-11-09,2026-11-09
 Apple:ap200691616,Apple,Health Sensing HW - Module Design Engineer,2026-10-27,2026-10-27
 Apple:ap200698901,Apple,Health Sensing HW - Sensor Engineer,2026-12-09,2026-12-10
+Apple:ap200702560,Apple,Health Sensing HW - Sensor Engineer,2026-12-23,2026-12-24
 Apple:ap200693208,Apple,Health Sensing HW – Sensor EE Architect,2026-11-03,2026-11-04
 Apple:ap200693313,Apple,Health Sensing PD - Mechanical Engineer (Optics),2026-11-04,2026-11-05
 Apple:ap200695322,Apple,Health Sensing PD - Mechanical Engineer (Optics),2026-11-16,2026-11-17
@@ -9276,6 +9295,7 @@ Apple:ap200693742,Apple,"Inventory Operations Specialist, Data Center Operations
 Apple:ap200695745,Apple,Janitorial Supervisor,2026-12-10,2026-12-11
 Apple:ap200687380,Apple,Java Server Engineer - ASE Products,2026-11-03,2026-11-04
 Apple:ap200702583,Apple,Job Title Software Development Engineer in Test - Charging & Inductive Power,2026-12-22,2026-12-23
+Apple:ap200702849,Apple,"Junior 3D Production Artist, Vision Products Software",2026-12-23,2026-12-24
 Apple:ap200692528,Apple,K-12 Education Account Executive,2026-11-02,2026-11-03
 Apple:ap200661735,Apple,K-12 Education Business Development Executive,2026-11-03,2026-11-03
 Apple:ap200692239,Apple,K-12 Education Systems Engineer,2026-11-05,2026-11-06
@@ -9312,6 +9332,14 @@ Apple:ap200699337,Apple,MEMS Sensor Architect,2026-12-11,2026-12-12
 Apple:ap200690294,Apple,ML - Data Scientist,2026-10-21,2026-10-21
 Apple:ap200672464,Apple,ML Agent Engineer,2026-10-28,2026-10-29
 Apple:ap200689239,Apple,"ML Data & Eval Engineer, Siri Agent Modeling",2026-10-15,2026-10-16
+Apple:ap200702581,Apple,ML Data Operations - Lead  (SCV),2026-12-23,2026-12-24
+Apple:ap200702827,Apple,ML Data Operations - Lead  (SCV),2026-12-23,2026-12-24
+Apple:ap200702829,Apple,ML Data Operations - Lead  (Tempe),2026-12-23,2026-12-24
+Apple:ap200702830,Apple,ML Data Operations - Lead  (Tempe),2026-12-23,2026-12-24
+Apple:ap200702823,Apple,ML Data Operations - Lead (Atlanta),2026-12-23,2026-12-24
+Apple:ap200702825,Apple,ML Data Operations - Lead (Atlanta),2026-12-23,2026-12-24
+Apple:ap200702805,Apple,ML Data Operations - Lead (New York),2026-12-23,2026-12-24
+Apple:ap200702798,Apple,ML Data Operations - Lead (Philadelphia),2026-12-23,2026-12-24
 Apple:ap200693280,Apple,ML Data Operations Engineer,2026-11-11,2026-11-11
 Apple:ap200694405,Apple,ML Data Operations Engineer,2026-11-11,2026-11-11
 Apple:ap200694408,Apple,ML Data Operations Engineer,2026-11-10,2026-11-11
@@ -9736,6 +9764,7 @@ Apple:ap200693492,Apple,RFIC Test Engineer,2026-11-05,2026-11-06
 Apple:ap200697986,Apple,RFIC Validation and Characterization Engineer,2026-12-07,2026-12-08
 Apple:ap200701961,Apple,RFIC Validation and Characterization Engineer,2026-12-22,2026-12-22
 Apple:ap200699123,Apple,Real-Time Computer Vision Architect,2026-12-11,2026-12-12
+Apple:ap200702527,Apple,"RealityKit Framework Engineer, Vision Products Software",2026-12-23,2026-12-24
 Apple:ap200697461,Apple,"RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software",2026-12-03,2026-12-03
 Apple:ap200693509,Apple,RealityKit Spatial UI Rendering Engineer,2026-11-04,2026-11-05
 Apple:ap200696324,Apple,Recruiting Research,2026-11-30,2026-12-01
@@ -9757,7 +9786,9 @@ Apple:ap200651274,Apple,"Retail Finance Program Manager, Analytics & Reporting",
 Apple:ap200686860,Apple,Retail Financial Analyst - WW Real Estate Finance,2026-10-21,2026-10-22
 Apple:ap200687215,Apple,"Retail Network Engineer, Infrastructure Services",2026-11-13,2026-11-14
 Apple:ap200695197,Apple,"Retail Network Engineer, Infrastructure Services",2026-11-16,2026-11-17
+Apple:ap200702799,Apple,Retail People Business Partner,2026-12-23,2026-12-24
 Apple:ap200690314,Apple,Retail Readiness Program Manager,2026-10-21,2026-10-21
+Apple:ap200695562,Apple,Retail Security Business Partner Manager,2026-12-24,2026-12-24
 Apple:ap200699751,Apple,"Revenue Operations Analyst, Apple Ads",2026-12-15,2026-12-16
 Apple:ap200699862,Apple,SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems,2026-12-16,2026-12-16
 Apple:ap200681224,Apple,SDS Compliance Senior EPM Manager,2026-11-17,2026-11-17
@@ -9966,6 +9997,7 @@ Apple:ap200690679,Apple,"Senior Reliability Engineer - Data, Apple Ads",2026-10-
 Apple:ap200689230,Apple,Senior Rendering Engine Software Engineer,2026-10-15,2026-10-15
 Apple:ap200695307,Apple,"Senior Research Manager, AI Evaluation Science",2026-11-16,2026-11-16
 Apple:ap200690434,Apple,Senior Retail Brand Manager,2026-10-21,2026-10-22
+Apple:ap200699999,Apple,Senior Retail Security Business Partner Manager,2026-12-24,2026-12-24
 Apple:ap200693010,Apple,"Senior SDET - Apple, Inc.",2026-11-03,2026-11-04
 Apple:ap200699971,Apple,Senior SOC Foundry Interface & Design Enablement Engineer,2026-12-16,2026-12-16
 Apple:ap200685003,Apple,Senior Search Engineer - Services Special Projects,2026-10-27,2026-10-29
@@ -10070,6 +10102,7 @@ Apple:ap200694798,Apple,"Senior Tools Governance Manager, Marcom",2026-11-13,202
 Apple:ap200695971,Apple,"Senior UI Software Engineer, Cocoa",2026-12-07,2026-12-08
 Apple:ap200701810,Apple,"Senior UI Software Engineer, Photos Workflows",2026-12-19,2026-12-19
 Apple:ap200694736,Apple,Senior WW Business Development Manager,2026-11-17,2026-11-17
+Apple:ap200702839,Apple,Senior Wireless Standard Engineer - Wireless Technologies & Ecosystems,2026-12-23,2026-12-24
 Apple:ap200696410,Apple,"Senior iOS & macOS UI Engineer, Settings",2026-11-21,2026-11-21
 Apple:ap200692779,Apple,Senior iOS App Development Engineer - Services Special Project,2026-11-01,2026-11-01
 Apple:ap200692954,Apple,Senior iOS App Development Engineer - Services Special Project,2026-11-02,2026-11-03
@@ -10211,6 +10244,7 @@ Apple:ap200688638,Apple,Software Development Engineer - Test,2026-12-09,2026-12-
 Apple:ap200692974,Apple,Software Development Engineer - Test,2026-11-03,2026-11-04
 Apple:ap200696408,Apple,Software Development Engineer - Test,2026-11-21,2026-11-21
 Apple:ap200692365,Apple,Software Development Engineer - Tools,2026-10-29,2026-10-29
+Apple:ap200702834,Apple,Software Development Engineer - Wireless Technologies & Ecosystems,2026-12-23,2026-12-24
 Apple:ap200694375,Apple,Software Development Engineer - iOS for Keyboard,2026-11-10,2026-11-11
 Apple:ap200701727,Apple,Software Development Engineer - iOS for Keyboard,2026-12-19,2026-12-19
 Apple:ap200700043,Apple,Software Development Engineer Test - Customer Systems,2026-12-18,2026-12-18
@@ -10453,6 +10487,7 @@ Apple:ap200620195,Apple,"Sr. Software Engineer, Information Systems & Technology
 Apple:ap200690727,Apple,"Sr. Software Engineer, Infrastructure Services",2026-11-02,2026-11-03
 Apple:ap200692285,Apple,"Sr. Software Engineer, Security Server Applications, Enterprise Technology Services",2026-10-28,2026-10-29
 Apple:ap200701823,Apple,"Sr. Software Engineer, Shared Frameworks - Creator Studio",2026-12-19,2026-12-19
+Apple:ap200702260,Apple,"Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software",2026-12-23,2026-12-24
 Apple:ap200698602,Apple,Sr. Software Frameworks Engineer,2026-12-10,2026-12-10
 Apple:ap200679705,Apple,"Sr. Software Quality Engineer, Sensing & Connectivity",2026-12-08,2026-12-08
 Apple:ap200688890,Apple,Sr. Staff / Distinguished Engineer,2026-10-15,2026-10-16
@@ -10702,6 +10737,7 @@ Apple:ap200695204,Apple,US-Lead Genius,2026-11-18,2026-11-18
 Apple:ap200697500,Apple,US-Lead Genius,2026-12-08,2026-12-08
 Apple:ap200697997,Apple,US-Lead Genius,2026-12-08,2026-12-08
 Apple:ap200698847,Apple,US-Lead Genius,2026-12-10,2026-12-11
+Apple:ap200702510,Apple,US-Lead Genius,2026-12-23,2026-12-24
 Apple:ap200668358,Apple,US-Manager,2026-11-04,2026-11-04
 Apple:ap200674648,Apple,US-Manager,2026-10-28,2026-10-29
 Apple:ap200679320,Apple,US-Manager,2026-12-22,2026-12-22
@@ -10763,12 +10799,17 @@ Apple:ap200699157,Apple,US-Manager,2026-12-11,2026-12-12
 Apple:ap200699565,Apple,US-Manager,2026-12-15,2026-12-16
 Apple:ap200699567,Apple,US-Manager,2026-12-15,2026-12-16
 Apple:ap200699872,Apple,US-Manager,2026-12-15,2026-12-16
+Apple:ap200700141,Apple,US-Manager,2026-12-23,2026-12-24
 Apple:ap200701041,Apple,US-Manager,2026-12-22,2026-12-22
 Apple:ap200701140,Apple,US-Manager,2026-12-22,2026-12-22
 Apple:ap200701314,Apple,US-Manager,2026-12-22,2026-12-23
 Apple:ap200701933,Apple,US-Manager,2026-12-23,2026-12-23
+Apple:ap200702246,Apple,US-Manager,2026-12-23,2026-12-24
 Apple:ap200702326,Apple,US-Manager,2026-12-21,2026-12-22
+Apple:ap200702595,Apple,US-Manager,2026-12-23,2026-12-24
+Apple:ap200702600,Apple,US-Manager,2026-12-23,2026-12-24
 Apple:ap200702654,Apple,US-Manager,2026-12-23,2026-12-23
+Apple:ap200702782,Apple,US-Manager,2026-12-23,2026-12-24
 Apple:ap200662666,Apple,US-Market Leader,2026-12-04,2026-12-05
 Apple:ap200697421,Apple,US-Market Leader,2026-12-03,2026-12-03
 Apple:ap200694938,Apple,US-Operations Lead,2026-11-18,2026-11-19
@@ -10815,6 +10856,7 @@ Apple:ap200695989,Apple,US-Senior Manager,2026-11-24,2026-11-24
 Apple:ap200696562,Apple,US-Senior Manager,2026-11-25,2026-11-25
 Apple:ap200700318,Apple,US-Senior Manager,2026-12-17,2026-12-18
 Apple:ap200700367,Apple,US-Senior Manager,2026-12-17,2026-12-18
+Apple:ap200702655,Apple,US-Senior Manager,2026-12-23,2026-12-24
 Apple:ap200684229,Apple,US-Store Leader,2026-11-11,2026-11-11
 Apple:ap200688152,Apple,US-Store Leader,2026-10-14,2026-10-15
 Apple:ap200689763,Apple,US-Store Leader,2026-10-21,2026-10-22
@@ -10833,6 +10875,7 @@ Apple:ap200699051,Apple,US-Store Leader,2026-12-10,2026-12-11
 Apple:ap200699294,Apple,US-Store Leader,2026-12-15,2026-12-16
 Apple:ap200699563,Apple,US-Store Leader,2026-12-15,2026-12-16
 Apple:ap200699650,Apple,US-Store Leader,2026-12-15,2026-12-16
+Apple:ap200700411,Apple,US-Store Leader,2026-12-23,2026-12-24
 Apple:ap200702516,Apple,US-Store Leader,2026-12-22,2026-12-23
 Apple:ap200679746,Apple,US-Technical Expert,2026-10-21,2026-10-22
 Apple:ap200683490,Apple,US-Technical Expert,2026-11-02,2026-11-03
@@ -10979,6 +11022,7 @@ Apple:ap200688941,Apple,Wireless SoC Design Engineer,2026-10-16,2026-10-17
 Apple:ap200688938,Apple,Wireless SoC RF Integration and Validation Engineer,2026-10-23,2026-10-24
 Apple:ap200688939,Apple,Wireless SoC RF Integration and Validation Engineer,2026-10-15,2026-10-16
 Apple:ap200673363,Apple,Wireless SoC Silicon Validation Engineering Program Manager,2026-10-26,2026-10-27
+Apple:ap200702844,Apple,"Wireless Software Development Engineer, Wireless Technologies & Ecosystems",2026-12-23,2026-12-24
 Apple:ap200693814,Apple,Wireless System Design Engineer,2026-11-16,2026-11-16
 Apple:ap200697235,Apple,Wireless System Engineer (Ranging and Sensing),2026-12-01,2026-12-02
 Apple:ap200698212,Apple,Wireless System Engineer (Ranging and Sensing),2026-12-07,2026-12-08
@@ -15492,6 +15536,7 @@ Crowe:wdR-52347,Crowe,Salesforce Implementation Intern,2026-11-17,2026-11-17
 Crowe:wdR-71034,Crowe,Salesforce Implementation Intern,,2026-10-14
 Crowe:wdR-52331,Crowe,Salesforce Project Coordinator,2026-10-02,2026-10-14
 Crowe:wdR-52332,Crowe,Salesforce Project Manager,2026-10-02,2026-10-14
+Crowe:wdR-52779,Crowe,Scrum Master,2026-12-24,2026-12-24
 Crowe:wdR-52856,Crowe,Security AI Engineer,2026-12-10,2026-12-11
 Crowe:wdR-51154,Crowe,Senior Audit Manager - Banking,,2026-10-14
 Crowe:wdR-51068,Crowe,Senior Audit Manager - Public Sector,,2026-10-14
@@ -15624,6 +15669,7 @@ DoorDash:gh8287013,DoorDash,"Assistant Site Manager, DashMart - [Nashville, TN]"
 DoorDash:gh8509875,DoorDash,"Assistant Site Manager, Wyoming, MI",2026-12-22,2026-12-23
 DoorDash:gh8511923,DoorDash,"Assistant Site Manager, Wyoming, MI",2026-12-23,2026-12-23
 DoorDash:gh8200957,DoorDash,Associate - Strategy & Operations,2026-09-14,2026-10-14
+DoorDash:gh8509031,DoorDash,"Associate Manager - Dashmart, Operational Analytics",2026-12-24,2026-12-24
 DoorDash:gh8511303,DoorDash,"Associate Manager - Dashmart, People Operations",2026-12-23,2026-12-23
 DoorDash:gh8243349,DoorDash,"Associate Manager Product Operations, Autonomy Commercialization - DoorDash Dot",2026-09-30,2026-10-14
 DoorDash:gh8205350,DoorDash,"Associate Manager,  DashMart - Supply Chain Profitability Strategy & Operations",2026-09-16,2026-10-14
@@ -15916,6 +15962,7 @@ DoorDash:gh8386816,DoorDash,"Manager, Strategic Account Management",2026-11-13,2
 DoorDash:gh8400022,DoorDash,"Manager, Strategic Sourcing - Corporate & Professional Services",2026-11-18,2026-11-18
 DoorDash:gh8350867,DoorDash,"Manager, Strategic Sourcing - Marketing",2026-11-03,2026-11-04
 DoorDash:gh8447752,DoorDash,"Manager, Strategic Sourcing - Marketing",2026-12-04,2026-12-04
+DoorDash:gh8512872,DoorDash,"Manager, Strategic Sourcing - Marketing, Creative & Production",2026-12-24,2026-12-24
 DoorDash:gh7951521,DoorDash,"Manager, Strategy & Operations — Enterprise Partnerships",2026-05-22,2026-10-14
 DoorDash:gh8048507,DoorDash,"Manager, Strategy & Operations, DoorDash for Business",2026-07-10,2026-10-14
 DoorDash:gh8500316,DoorDash,"Manager, Strategy & OperationsDoorDash Drive",2026-12-18,2026-12-18
@@ -15953,6 +16000,7 @@ DoorDash:gh8068583,DoorDash,"People Business Partner, Labs",2026-09-09,2026-10-1
 DoorDash:gh8348870,DoorDash,Perception & State Estimation Engineer - DoorDash Air,2026-11-03,2026-11-04
 DoorDash:gh8507237,DoorDash,Perception Engineer - Dot,2026-12-22,2026-12-22
 DoorDash:gh8507473,DoorDash,Premium Onboarding Partner (POP),2026-12-21,2026-12-22
+DoorDash:gh8512050,DoorDash,Premium Resolution Partner (PRP),2026-12-23,2026-12-24
 DoorDash:gh8243566,DoorDash,"Premium Resolutions Partner, DoorDash for Business",2026-09-30,2026-10-14
 DoorDash:gh8417670,DoorDash,Principal Engineer AI/ML Platform,2026-11-25,2026-11-25
 DoorDash:gh8473973,DoorDash,"Principal Engineer, Data Platform",2026-12-11,2026-12-12
@@ -16522,6 +16570,7 @@ Fictiv:gh8615189002,Fictiv,Solutions Engineer (Manufacturing) - US Shift,2026-07
 Fictiv:gh8988995002,Fictiv,"Solutions Engineer, MX",2026-12-21,2026-12-21
 Fictiv:gh8968200002,Fictiv,"Sourcing Manager, India",2026-12-02,2026-12-02
 Fictiv:gh8916444002,Fictiv,Sourcing Specialist,2026-10-26,2026-10-27
+Fictiv:gh8990026002,Fictiv,Sr HR Business Partner-GCC,2026-12-24,2026-12-24
 Fictiv:gh8881017002,Fictiv,"Sr Manager, Business Operations — Operations & Supply Chain",2026-10-09,2026-10-14
 Fictiv:gh8881468002,Fictiv,Sr. Financial Analyst-Systems,2026-10-09,2026-10-14
 Fictiv:gh8615127002,Fictiv,"Staff Strategic Program Manager (Monterrey, México)",2026-08-18,2026-10-14
@@ -16687,6 +16736,7 @@ Flexport:gh8488969,Flexport,Global Operations Specialist,2026-12-15,2026-12-16
 Flexport:gh8506410,Flexport,Global Operations Specialist,2026-12-21,2026-12-22
 Flexport:gh8502642,Flexport,Global Operations Specialist - Weekend Shift,2026-12-18,2026-12-19
 Flexport:gh8502646,Flexport,Global Operations Specialist - Weekend Shift,2026-12-18,2026-12-19
+Flexport:gh8512746,Flexport,Group Product Manager,2026-12-24,2026-12-24
 Flexport:gh8212834,Flexport,HR Coordinator,2026-09-18,2026-10-14
 Flexport:gh8087877,Flexport,HR Generalist,2026-07-26,2026-10-14
 Flexport:gh8238543,Flexport,HR Manager,2026-09-28,2026-10-14
@@ -16718,6 +16768,7 @@ Flexport:gh8265884,Flexport,"Manager, Ocean Procurement",2026-10-08,2026-10-14
 Flexport:gh8171209,Flexport,Market Performance Associate - Ocean Gateway,2026-09-03,2026-10-14
 Flexport:gh7981879,Flexport,Marketing Manager APAC,2026-06-04,2026-10-14
 Flexport:gh8136589,Flexport,Mid-market Sales Manager,2026-08-26,2026-10-14
+Flexport:gh8410830,Flexport,Ocean Freight Manager,2026-12-24,2026-12-24
 Flexport:gh7273081,Flexport,Ocean Gateway Associate,2025-09-24,2026-10-29
 Flexport:gh7312100,Flexport,Ocean Operations Associate,2025-11-21,2026-10-23
 Flexport:gh7702522,Flexport,Ocean Operations Associate,2026-03-11,2026-10-29
@@ -16767,6 +16818,7 @@ Flexport:gh8488040,Flexport,Regional Pricing Associate,2026-12-16,2026-12-17
 Flexport:gh8172300,Flexport,Rotational Development Program,2026-09-04,2026-10-14
 Flexport:gh8224715,Flexport,Rotational Development Program,2026-09-22,2026-10-14
 Flexport:gh8353044,Flexport,Rotational Development Program,2026-11-04,2026-11-05
+Flexport:gh8512086,Flexport,Rotational Development Program,2026-12-23,2026-12-24
 Flexport:gh7958603,Flexport,Sales Development Manager,2026-06-18,2026-10-14
 Flexport:gh7122960,Flexport,Sales Development Representative,2025-07-31,2026-11-06
 Flexport:gh7242880,Flexport,Sales Development Representative,2025-09-10,2026-10-14
@@ -17289,6 +17341,7 @@ Fortune Brands:sr744000161170667,Fortune Brands,3rd Shift Molding Operator,2026-
 Fortune Brands:sr744000165230450,Fortune Brands,3rd Shift W/E Nights Maintenance Tech,2026-12-04,2026-12-04
 Fortune Brands:sr744000040620830,Fortune Brands,ATM Application,2025-02-04,2026-10-14
 Fortune Brands:sr744000166305615,Fortune Brands,Accounting Specialist,2026-12-09,2026-12-10
+Fortune Brands:sr744000168813199,Fortune Brands,Assembler IV,2026-12-23,2026-12-24
 Fortune Brands:sr744000162365499,Fortune Brands,Associate Creative Director- Moen & House of Rohl,2026-11-18,2026-11-18
 Fortune Brands:sr744000160932371,Fortune Brands,Associate Product Development Engineer,2026-11-10,2026-11-10
 Fortune Brands:sr744000161549729,Fortune Brands,Associate Product Manager - Bathroom Wholesale,2026-11-13,2026-11-13
@@ -17360,6 +17413,7 @@ Fortune Brands:sr744000154465288,Fortune Brands,Facilities Maintenance Team Lead
 Fortune Brands:sr744000156338543,Fortune Brands,Facilities Maintenance VII - New Bern,2026-10-19,2026-10-20
 Fortune Brands:sr744000116960107,Fortune Brands,Facilities Maintenance VII - New Bern - 2nd shift,2026-03-26,2026-10-14
 Fortune Brands:sr744000168618160,Fortune Brands,Finished Goods Inspector III,2026-12-22,2026-12-23
+Fortune Brands:sr744000168811790,Fortune Brands,General Labor,2026-12-23,2026-12-24
 Fortune Brands:sr744000168610579,Fortune Brands,Global Sourcing Category Manager - Raw Materials - Metals & Resins,2026-12-22,2026-12-23
 Fortune Brands:sr744000167030629,Fortune Brands,Grinder Operator,2026-12-14,2026-12-15
 Fortune Brands:sr744000155772739,Fortune Brands,IT Technical Support,2026-10-15,2026-10-16
@@ -17518,6 +17572,8 @@ Fortune Brands:sr744000165328019,Fortune Brands,Packer IV,2026-12-04,2026-12-05
 Fortune Brands:sr744000168614809,Fortune Brands,Packer IV (entryset),2026-12-22,2026-12-23
 Fortune Brands:sr744000152775329,Fortune Brands,People Services Specialist,2026-09-30,2026-10-14
 Fortune Brands:sr744000151711610,Fortune Brands,"People Services Specialist, Tier 2 Program Operations",2026-09-24,2026-10-14
+Fortune Brands:sr744000168814029,Fortune Brands,Picker IV,2026-12-23,2026-12-24
+Fortune Brands:sr744000168813399,Fortune Brands,Picker IV (P&P),2026-12-23,2026-12-24
 Fortune Brands:sr744000155028169,Fortune Brands,Plant HR Specialist (Manufacturing),2026-10-12,2026-10-14
 Fortune Brands:sr744000165807199,Fortune Brands,Press Helper Facilities Maintenance Tech I - Butler,2026-12-07,2026-12-08
 Fortune Brands:sr744000165837350,Fortune Brands,Principal Materials Engineer,2026-12-07,2026-12-08
@@ -17765,6 +17821,7 @@ Google:go101179670845629126,Google,"Accountant, Spend Controllership",2026-10-22
 Google:go109606783227437766,Google,"Accountant, Spend Controllership",2026-10-14,2026-10-15
 Google:go122148241008403142,Google,"Accountant, Spend Controllership",2026-11-19,2026-11-20
 Google:go141716489966101190,Google,"Accountant, Spend Controllership",2026-11-18,2026-11-18
+Google:go103950686839808710,Google,"Accounting Advisor, Cloud Strategic Deals",2026-12-23,2026-12-24
 Google:go133103139212403398,Google,Administrative Business Partner,2026-11-17,2026-11-17
 Google:go79922093944120006,Google,Administrative Business Partner,2026-11-10,2026-11-10
 Google:go107110352545555142,Google,Administrative Business Partner II,2026-12-02,2026-12-03
@@ -17828,6 +17885,7 @@ Google:go118330442431505094,Google,"Ads Solutions Engineer, gTech Agency and Par
 Google:go110632825144648390,Google,"Advanced Mechanical Manufacturing Engineer, Platforms and Infrastructure Engineering",2026-10-21,2026-10-22
 Google:go87463651715228358,Google,"Advanced Packaging Development Engineer, Quantum AI",2026-12-10,2026-12-11
 Google:go97596408353170118,Google,"Advanced Silicon Sourcing and Strategic Partnerships Manager, Infrastructure Supply Chain and Manufacturing Operations",2026-11-12,2026-11-12
+Google:go77998776450458310,Google,"Agentic AI Business Lead, Creator and Consumer",2026-12-24,2026-12-24
 Google:go138871900108399302,Google,Agentic AI Security Consultant,2026-10-13,2026-10-15
 Google:go92090180017496774,Google,"Agentic Data Cloud Customer Engineer III, Telco, Media, Entertainment and Gaming, Google Cloud",2026-10-20,2026-10-20
 Google:go118659423236170438,Google,"Agentic Data Cloud Database Engineer, Google Cloud",2026-10-17,2026-10-17
@@ -18350,9 +18408,12 @@ Google:go110370822207480518,Google,"Data Cloud Sales Specialist III, Google Clou
 Google:go76133763137839814,Google,"Data Cloud Sales Specialist III, Power and Utility, Google Cloud",2026-11-02,2026-11-02
 Google:go88829350652060358,Google,"Data Cloud Sales Specialist IV, Power and Utility, Google Cloud",2026-10-08,2026-10-26
 Google:go73586707944874694,Google,"Data Cloud Sales Specialist IV, Southeast, Google Cloud",2026-11-10,2026-11-10
+Google:go87871428795212486,Google,"Data Cloud Sales Specialist Manager III, Financial Services, Google Cloud",2026-12-23,2026-12-24
 Google:go101762470795715270,Google,"Data Cloud Sales Specialist Manager III, Google Cloud",2026-11-20,2026-11-20
 Google:go81551514341909190,Google,"Data Cloud Sales Specialist Manager III, Google Cloud",2026-11-23,2026-11-23
 Google:go108216604050760390,Google,"Data Cloud Sales Specialist Manager III, HCLS, Google Cloud",2026-11-20,2026-11-20
+Google:go113784993716544198,Google,"Data Cloud Sales Specialist Manager III, ISV, Google Cloud",2026-12-23,2026-12-24
+Google:go105182139862917830,Google,"Data Cloud Sales Specialist Manager III, Power and Energy, Google Cloud",2026-12-23,2026-12-24
 Google:go123205146560602822,Google,"Data Cloud Sales Specialist Manager III, Power and Energy, Google Cloud",2026-11-20,2026-11-20
 Google:go140050214453945030,Google,"Data Cloud Sales Specialist Manager III, Power and Energy, Google Cloud",2026-11-20,2026-11-20
 Google:go76486072862679750,Google,"Data Cloud Sales Specialist Manager III, Retail, Google Cloud",2026-11-20,2026-11-20
@@ -18439,6 +18500,7 @@ Google:go110180941703324358,Google,"Director, Government Affairs and Public Poli
 Google:go121464536975712966,Google,"Director, Government Affairs and Public Policy, YouTube Product Public Policy",2026-12-09,2026-12-10
 Google:go101723295325266630,Google,"Director, Hardware, Software, Telecom Category Management",2026-12-02,2026-12-03
 Google:go83649804776678086,Google,"Director, Head of Compute Finance",2026-10-16,2026-10-16
+Google:go83611645871301318,Google,"Director, Healthcare Life Sciences, North America, Google Cloud",2026-12-23,2026-12-24
 Google:go120588506454991558,Google,"Director, Megasite Data Center Operations",2026-11-24,2026-11-24
 Google:go141375802422764230,Google,"Director, Megasite Data Center Operations",2026-11-06,2026-11-07
 Google:go135438130395128518,Google,"Director, New Product Integration and Vendor Risk Management",2026-11-05,2026-11-06
@@ -18621,18 +18683,21 @@ Google:go85303169617142470,Google,"Field Sales Representative III, Federal Civil
 Google:go116542637598483142,Google,"Field Sales Representative III, Gaming, Google Cloud",2026-12-22,2026-12-22
 Google:go84012763872928454,Google,"Field Sales Representative III, Greenfield, Startups, Google Cloud",2026-10-14,2026-10-15
 Google:go126465947203445446,Google,"Field Sales Representative III, Public Sector, Illinois, Google Public Sector",2026-10-19,2026-10-20
+Google:go78864229540471494,Google,"Field Sales Representative III, Retail, Google Cloud",2026-12-23,2026-12-24
 Google:go77102352351273670,Google,"Field Sales Representative III, Semiconductor",2026-12-14,2026-12-15
 Google:go105714032907821766,Google,"Field Sales Representative III, Semiconductor, Google Cloud",2026-12-09,2026-12-10
 Google:go106938699882603206,Google,"Field Sales Representative III, Semiconductor, Google Cloud",2026-12-14,2026-12-15
 Google:go97825947511595718,Google,"Field Sales Representative III, Semiconductor, Google Cloud",2026-12-14,2026-12-15
 Google:go140026818693341894,Google,"Field Sales Representative III, Strategic Accounts, Cloud",2026-12-11,2026-12-12
 Google:go93208187653497542,Google,"Field Sales Representative III, Strategic Accounts, Google Cloud",2026-12-09,2026-12-10
+Google:go112338723609158342,Google,"Field Sales Representative ISV, Google Public Sector",2026-12-24,2026-12-24
 Google:go79679826650112710,Google,"Field Sales Representative, CA State Government, Google Public Sector",2026-12-17,2026-12-17
 Google:go117027559001989830,Google,"Field Sales Representative, Civilian, Google Public Sector",2026-10-14,2026-10-15
 Google:go98920070029157062,Google,"Field Sales Representative, Civilian, Google Public Sector",2026-11-25,2026-11-25
 Google:go132034519136903878,Google,"Field Sales Representative, Enterprise Greenfield, Energy, Google Cloud",2026-10-29,2026-10-29
 Google:go77414888531468998,Google,"Field Sales Representative, Enterprise Greenfield, Google Cloud",2026-12-14,2026-12-15
 Google:go91812800023667398,Google,"Field Sales Representative, Enterprise Growth, Google Cloud",2026-12-16,2026-12-16
+Google:go76910259938960070,Google,"Field Sales Representative, Enterprise Growth, Manufacturing, Google Cloud",2026-12-24,2026-12-24
 Google:go80588644145865414,Google,"Field Sales Representative, Enterprise, Google Cloud",2026-10-14,2026-10-15
 Google:go83364152675836614,Google,"Field Sales Representative, Enterprise, Google Cloud",2026-12-16,2026-12-16
 Google:go82589718532760262,Google,"Field Sales Representative, Google Public Sector",2026-12-22,2026-12-22
@@ -18841,6 +18906,7 @@ Google:go105807124444914374,Google,"Group Product Manager, AI Model Ecosystem, A
 Google:go117061726272135878,Google,"Group Product Manager, AI Security and Privacy Platforms, DeepMind",2026-11-04,2026-11-04
 Google:go109934284952740550,Google,"Group Product Manager, AI/ML, YouTube Recommendations",2026-12-11,2026-12-12
 Google:go125510110821655238,Google,"Group Product Manager, Agent Platform and Open Source",2026-10-20,2026-10-20
+Google:go111313016699396806,Google,"Group Product Manager, Agentic Commerce and Universal Commerce Protocol",2026-12-23,2026-12-24
 Google:go127128526171054790,Google,"Group Product Manager, Agentic Commerce and Universal Commerce Protocol",2026-11-10,2026-11-10
 Google:go140626616244937414,Google,"Group Product Manager, Android Next-Gen Platform and Longevity",2026-11-16,2026-11-17
 Google:go72444764187697862,Google,"Group Product Manager, Android and Wear Health Services",2026-11-02,2026-11-02
@@ -18911,6 +18977,7 @@ Google:go83754207647015622,Google,"Head of Industry, Lead Gen and Marketplaces, 
 Google:go139646412366193350,Google,"Head of Industry, Tech B2B",2026-10-27,2026-10-27
 Google:go103002234580542150,Google,"Head of Internal and Executive Comms, AI and Infrastructure",2026-11-11,2026-11-12
 Google:go97558937984737990,Google,"Head of Internal and Executive Comms, AI and Infrastructure",2026-12-11,2026-12-12
+Google:go106775744528425670,Google,"Head of NorthAm Partner Strategy and Operations, Google Cloud",2026-12-24,2026-12-24
 Google:go88356737551082182,Google,Head of Planning Automation for Equipment Supply Chain,2026-10-28,2026-10-28
 Google:go87255131053007558,Google,"Head of Research, Professional Intelligence, DeepMind",2026-12-01,2026-12-02
 Google:go105744680720704198,Google,"Head of Security Portfolio Strategy and Field Integration, Google Cloud Security",2026-10-30,2026-10-31
@@ -18940,6 +19007,8 @@ Google:go134499820969566918,Google,"Investments Accounting Advisor, Cloud Strate
 Google:go102466151795040966,Google,"Key Account Executive IV,  Google Cloud",2026-10-27,2026-10-27
 Google:go73959439433900742,Google,"Key Account Executive IV, FinServ Google Cloud",2026-10-21,2026-10-21
 Google:go84502397392429766,Google,"Key Account Executive IV, FinServ Google Cloud",2026-11-24,2026-11-24
+Google:go131007468976120518,Google,"Key Account Executive IV, Financial Services, Google Cloud",2026-12-23,2026-12-24
+Google:go89820725472305862,Google,"Key Account Executive IV, Google Cloud",2026-12-24,2026-12-24
 Google:go138373218703418054,Google,"Key Account Executive, Google Cloud",2026-11-18,2026-11-19
 Google:go76024615133946566,Google,"Key Account Executive, Google Cloud",2026-10-28,2026-10-28
 Google:go82504656705462982,Google,"Key Account Executive, Growth, Google Cloud",2026-12-02,2026-12-03
@@ -19202,8 +19271,11 @@ Google:go118369092842201798,Google,Physical Hardware Engineering Director,2026-1
 Google:go108237489402979014,Google,Pixel Devices Product Marketing Manager,2026-12-03,2026-12-04
 Google:go137691022204248774,Google,"Plant Manager, Module Integration, Data Centers",2026-12-16,2026-12-16
 Google:go130145388509176518,Google,"Platform Application Engineer, Cloud AI Infrastructure",2026-11-12,2026-11-12
+Google:go115864359183229638,Google,"Platform Customer Engineer, Financial Services, Google Cloud",2026-12-24,2026-12-24
 Google:go75046531895304902,Google,"Platform Customer Engineer, SMB, Google Cloud",2026-12-03,2026-12-03
+Google:go121965085349290694,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-23,2026-12-24
 Google:go128273739472085702,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-21,2026-12-21
+Google:go74611043686326982,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-23,2026-12-24
 Google:go79636189782385350,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-18,2026-12-18
 Google:go83460016345883334,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-18,2026-12-18
 Google:go90310983104242374,Google,"Platform Customer Engineer, Startups, Google Cloud",2026-12-04,2026-12-04
@@ -19595,6 +19667,7 @@ Google:go113603828774773446,Google,"Program Manager III, Transportation Operatio
 Google:go104951324025463494,Google,"Program Manager III, Transportation and Brokerage Category Management, Cloud Supply Chain",2026-12-03,2026-12-03
 Google:go83290400571171526,Google,"Program Manager, AI/ML",2026-11-19,2026-11-19
 Google:go77772443485119174,Google,"Program Manager, Central Product Operations",2026-10-23,2026-10-23
+Google:go85545824263512774,Google,"Program Manager, Cloud AI GTM Programs",2026-12-24,2026-12-24
 Google:go78528576772547270,Google,"Program Manager, Commercial Governance, Analytics and Invoicing",2026-11-06,2026-11-06
 Google:go125105800585585350,Google,"Program Manager, Controls, Trust and Safety",2026-10-23,2026-10-24
 Google:go99907982568891078,Google,"Program Manager, Core, HR",2026-10-20,2026-10-20
@@ -19665,6 +19738,7 @@ Google:go130979185542734534,Google,"Research Data Scientist, Core Metrics",2026-
 Google:go139846916471956166,Google,"Research Data Scientist, Core Metrics",2026-11-25,2026-11-25
 Google:go104567463739302598,Google,"Research Data Scientist, Magic Eye",2026-10-16,2026-10-16
 Google:go137566436208845510,Google,"Research Data Scientist, YouTube Music and Premium",2026-10-14,2026-10-15
+Google:go92087368692966086,Google,"Research Engineer III, Representation Learning, DeepMind",2026-12-24,2026-12-24
 Google:go79472586961887942,Google,"Research Engineer, Benchmarking, Robotics, DeepMind",2026-11-18,2026-11-18
 Google:go103014476579513030,Google,"Research Engineer, Frontier Safety Mitigations, DeepMind",2026-10-12,2026-10-15
 Google:go95728972678996678,Google,"Research Engineer, Frontier Safety Mitigations, DeepMind",2026-12-15,2026-12-15
@@ -20121,6 +20195,7 @@ Google:go111046801741488838,Google,"Senior Product Manager, Google Messages",202
 Google:go97940772388512454,Google,"Senior Product Manager, Google Messages",2026-11-05,2026-11-05
 Google:go120902769212039878,Google,"Senior Product Manager, Google Photos, Search",2026-11-20,2026-11-20
 Google:go86588634001482438,Google,"Senior Product Manager, Google Wallet, In-store Integrations",2026-09-29,2026-10-19
+Google:go73656942471324358,Google,"Senior Product Manager, Google Workspace",2026-12-23,2026-12-24
 Google:go112355151859065542,Google,"Senior Product Manager, Image Search",2026-12-08,2026-12-08
 Google:go136600756567319238,Google,"Senior Product Manager, Image Search",2026-10-29,2026-10-30
 Google:go109148347008197318,Google,"Senior Product Manager, Images Feed Quality, Google Search",2026-10-21,2026-10-21
@@ -20471,6 +20546,7 @@ Google:go114148238696555206,Google,"Senior Software Engineer, Workspace Abuse an
 Google:go75377129486721734,Google,"Senior Software Engineer, XProf SOC Architect, Performance",2026-11-17,2026-11-17
 Google:go127655434906411718,Google,"Senior Software Engineer, YouTube Ads Marketplace Optimization",2026-11-03,2026-11-03
 Google:go85563020238824134,Google,"Senior Software Engineering Manager, AI/ML",2026-11-05,2026-11-05
+Google:go122331085282386630,Google,"Senior Software Engineering Manager, AI/ML GenAI, Google Cloud AI",2026-12-24,2026-12-24
 Google:go106584365080683206,Google,"Senior Software Engineering Manager, AI/ML, Google Cloud AI",2026-12-08,2026-12-08
 Google:go107383537161642694,Google,"Senior Software Engineering Manager, Agentic Policies Platform",2026-10-28,2026-10-29
 Google:go89053320311644870,Google,"Senior Software Engineering Manager, Agentic and UI Automation Experiences",2026-10-15,2026-10-16
@@ -20647,6 +20723,7 @@ Google:go108651843151635142,Google,"Senior Tech Lead Manager, Search Discover Se
 Google:go138366881479172806,Google,Senior Technical Program Manager,2026-10-29,2026-10-29
 Google:go102755118268457670,Google,Senior Technical Program Manager I,2026-12-04,2026-12-04
 Google:go74698716853740230,Google,"Senior Technical Program Manager I, AI Data Operations",2026-12-11,2026-12-12
+Google:go89454450661302982,Google,"Senior Technical Program Manager I, Agentic Work Management, Core AI Systems",2026-12-23,2026-12-24
 Google:go83216886837191366,Google,"Senior Technical Program Manager I, Asset Portfolio Delivery, Google Cloud",2026-12-18,2026-12-18
 Google:go81380051999695558,Google,"Senior Technical Program Manager I, Capacity Planning, Google Data Centers",2026-10-15,2026-10-15
 Google:go97146888486036166,Google,"Senior Technical Program Manager I, Data Center Demand and Allocation Planning, Google Cloud",2026-11-11,2026-11-11
@@ -21125,6 +21202,7 @@ Google:go78767406213669574,Google,"Staff AI/ML Research Engineer, Cloud AI Resea
 Google:go119960333128213190,Google,"Staff AI/ML Software Engineer, YouTube Ads Diffusion Modeling",2026-11-16,2026-11-16
 Google:go92874004838130374,Google,"Staff ASIC Power Engineer, ML Accelerators",2026-12-08,2026-12-08
 Google:go107224983343637190,Google,Staff ATE Test Engineer,2026-10-16,2026-10-16
+Google:go94324325099676358,Google,"Staff ATE Test Engineer, AI Infrastructure",2026-12-24,2026-12-24
 Google:go123603248421446342,Google,Staff Applied AI Agent Engineer,2026-10-22,2026-10-23
 Google:go114772039746626246,Google,"Staff Applied ML Software Engineer, Recommendations, YouTube",2026-10-21,2026-10-22
 Google:go90075558766879430,Google,"Staff Applied ML Software Engineer, Recommendations, YouTube",2026-12-14,2026-12-15
@@ -21251,6 +21329,7 @@ Google:go118046322828681926,Google,"Staff Security Engineer, Product Security En
 Google:go109322767509136070,Google,"Staff Security Engineer, Red Team",2026-12-10,2026-12-11
 Google:go124658169698755270,Google,"Staff Security Engineer, Silicon Software",2026-10-14,2026-10-15
 Google:go117638844517360326,Google,"Staff Security Engineer, Trust and Safety Intel Security Engineering",2026-10-20,2026-10-21
+Google:go130116589679715014,Google,"Staff Security Engineer, Trust and Safety Intel Security Engineering",2026-12-23,2026-12-24
 Google:go111922894539236038,Google,"Staff Security Engineering, Detection, Google Cloud CISO",2026-11-25,2026-11-25
 Google:go79051037263962822,Google,"Staff Semiconductor Thin Films Process Engineer, Raxium",2026-10-22,2026-10-23
 Google:go104146624321594054,Google,"Staff Semiconductor Wet Chemical Process Engineer, Raxium",2026-11-19,2026-11-19
@@ -21387,6 +21466,7 @@ Google:go89651463227089606,Google,"Staff Software Engineer, Infrastructure",2026
 Google:go92534162329608902,Google,"Staff Software Engineer, Infrastructure",2026-11-11,2026-11-11
 Google:go97225533632193222,Google,"Staff Software Engineer, Infrastructure",2026-11-23,2026-11-23
 Google:go99851955525821126,Google,"Staff Software Engineer, Infrastructure",2026-11-06,2026-11-06
+Google:go130133821088506566,Google,"Staff Software Engineer, Infrastructure, Google Cloud",2026-12-24,2026-12-24
 Google:go141468689680474822,Google,"Staff Software Engineer, Infrastructure, Google Cloud",2026-10-30,2026-10-31
 Google:go76052900446380742,Google,"Staff Software Engineer, Infrastructure, Google Cloud AI",2026-07-31,2026-11-02
 Google:go109451955192898246,Google,"Staff Software Engineer, Infrastructure, Google Cloud Compute",2025-12-15,2026-10-16
@@ -21578,6 +21658,7 @@ Google:go78008706414846662,Google,Strategy and Operations Senior Associate,2026-
 Google:go99725824415933126,Google,"Strategy and Operations Senior Associate, Play Partnerships",2026-10-19,2026-10-20
 Google:go123067892290724550,Google,"Strategy and Operations Senior Associate, Retail Performance Search+, GTM",2026-11-10,2026-11-10
 Google:go96107531096466118,Google,"Strategy and Operations Senior Associate, gSO Ads Central",2026-12-07,2026-12-08
+Google:go103331524354417350,Google,"Strategy and Operations Senior Associate, gTech Ads Programs",2026-12-24,2026-12-24
 Google:go84903387350344390,Google,"Strategy and Operations Senior Associate, gTech Ads Programs",2026-12-14,2026-12-15
 Google:go112250681074557638,Google,"Strategy and Operations Senior Associate, gTech Strategy and Operations",2026-12-11,2026-12-12
 Google:go76231794961064646,Google,"Strategy and Operations Senior Manager, Central Strategic Initiatives, gTech Strategy and Operations",2026-10-14,2026-10-15
@@ -21687,6 +21768,7 @@ Google:go140140068391002822,Google,"Technical Program Manager II, Fabrication, Q
 Google:go101504286352908998,Google,"Technical Program Manager II, Fiber Construction, Cloud Networking",2026-12-04,2026-12-04
 Google:go97214815541306054,Google,"Technical Program Manager II, Fiber Infrastructure Design, Data Centers",2026-10-27,2026-10-28
 Google:go74846288708805318,Google,"Technical Program Manager II, Global Infrastructure, Google Cloud",2026-11-19,2026-11-19
+Google:go100516774587310790,Google,"Technical Program Manager II, Global Network Solutions, Google Cloud",2026-12-24,2026-12-24
 Google:go115324174972396230,Google,"Technical Program Manager II, Global Network Solutions, Google Cloud",2026-10-15,2026-10-15
 Google:go82624357444002502,Google,"Technical Program Manager II, Hardware Development, Geo",2026-12-08,2026-12-08
 Google:go106092127468823238,Google,"Technical Program Manager II, Integrated Infrastructure Planning, Google Cloud",2026-12-09,2026-12-10
@@ -21854,6 +21936,7 @@ Google:go116076162274206406,Google,"Technical Program Manager, Global Server Ope
 Google:go112384564868850374,Google,"Technical Program Manager, Google Enterprise Network PMO, Strategic Programs",2026-11-12,2026-11-12
 Google:go98454984126800582,Google,"Technical Program Manager, Google Enterprise Network, Strategic Programs",2026-12-21,2026-12-21
 Google:go87340399038735046,Google,"Technical Program Manager, Google Play Games",2026-12-17,2026-12-17
+Google:go126750159953371846,Google,"Technical Program Manager, Google Public Sector",2026-12-23,2026-12-24
 Google:go143788535734772422,Google,"Technical Program Manager, Google Public Sector Services, National Security",2026-12-22,2026-12-22
 Google:go102871400213029574,Google,"Technical Program Manager, Health Guardian",2026-12-15,2026-12-15
 Google:go79008891555193542,Google,"Technical Program Manager, Infrastructure Deployment Software",2026-11-06,2026-11-07
@@ -21905,6 +21988,7 @@ Google:go95454871087391430,Google,"Technical Writer, Regulatory and Policy, gTec
 Google:go143655916808348358,Google,"Technology Auditor, Internal Audit",2026-11-23,2026-11-23
 Google:go102365192146297542,Google,"Thermal Systems Senior Manager, Google Cloud",2026-11-17,2026-11-17
 Google:go138701658073768646,Google,"Thermal Test Engineer, Platforms",2026-12-03,2026-12-03
+Google:go127261295421334214,Google,"Threat Modeling Lead, Harmful Manipulation, DeepMind",2026-12-24,2026-12-24
 Google:go89317117202965190,Google,"Threat Modeling Lead, Harmful Manipulation, DeepMind",2026-10-14,2026-10-15
 Google:go81355070053982918,Google,"Tooling Policy Specialist, Legal Content Policy and Standards",2026-12-15,2026-12-16
 Google:go111530548203004614,Google,"Trade Policy Manager, Government Affairs and Public Policy",2026-12-18,2026-12-18
@@ -23233,6 +23317,7 @@ ITW:wdJR10705,ITW,Work Truck Applications Specialist,2026-10-26,2026-10-27
 Intuitive:sr744000168722839,Intuitive,AI Product Engineer/Architect,2026-12-23,2026-12-23
 Intuitive:sr744000151714759,Intuitive,AI Research Intern,2026-09-24,2026-10-15
 Intuitive:sr744000158312151,Intuitive,AI Research Intern,2026-10-28,2026-10-29
+Intuitive:sr744000168821019,Intuitive,AI Research Intern,2026-12-24,2026-12-24
 Intuitive:sr744000168722009,Intuitive,AI Solution Engineer/Architect,2026-12-23,2026-12-23
 Intuitive:sr744000164668000,Intuitive,"AI Solutions Engineering Intern, Global Operations",2026-12-02,2026-12-02
 Intuitive:sr744000153045889,Intuitive,AI Visibility and SEO Manager,2026-10-01,2026-10-15
@@ -24492,6 +24577,7 @@ Intuitive:sr744000164637928,Intuitive,da Vinci Specialist,2026-12-01,2026-12-02
 Intuitive:sr744000164656815,Intuitive,da Vinci Specialist,2026-12-01,2026-12-02
 Intuitive:sr744000167464099,Intuitive,da Vinci Specialist,2026-12-16,2026-12-16
 Intuitive:sr744000168589169,Intuitive,da Vinci Specialist,2026-12-22,2026-12-22
+Intuitive:sr744000168810999,Intuitive,da Vinci Specialist,2026-12-23,2026-12-24
 Intuitive:sr744000167423359,Intuitive,da Vinci Specialist - Baltimore MD,2026-12-16,2026-12-16
 Intuitive:sr744000164378218,Intuitive,da Vinci Specialist - Charleston,2026-11-30,2026-12-01
 Intuitive:sr744000160745999,Intuitive,"da Vinci Specialist - Chattanooga, TN",2026-11-09,2026-11-10
@@ -24910,6 +24996,7 @@ Kraft Heinz:ef1970324837569299,Kraft Heinz,"Buyer, Indirects - MRO Data Analyst"
 Kraft Heinz:ef1970324837654093,Kraft Heinz,"Buyer, Ingredients - Eggs & Alcohol",2026-12-07,2026-12-08
 Kraft Heinz:ef1970324837562498,Kraft Heinz,CI Manager,2026-10-12,2026-10-15
 Kraft Heinz:ef1970324837593762,Kraft Heinz,CI Manager,2026-11-10,2026-11-10
+Kraft Heinz:ef1970324837684760,Kraft Heinz,Chill Tank Operator 2nd Shift,2026-12-23,2026-12-24
 Kraft Heinz:ef1970324837564848,Kraft Heinz,Compliance Manager,2026-10-15,2026-10-16
 Kraft Heinz:ef1970324837632458,Kraft Heinz,Compliance Manager,2026-11-30,2026-12-01
 Kraft Heinz:ef1970324837593822,Kraft Heinz,Continuous Improvement Manager,2026-11-11,2026-11-11
@@ -25059,6 +25146,7 @@ Kraft Heinz:ef1970324837569292,Kraft Heinz,National Account Manager K12,2026-10-
 Kraft Heinz:ef1970324837569312,Kraft Heinz,National Account Manager Travel/Lodging/Hotel/Resorts,2026-10-23,2026-10-24
 Kraft Heinz:ef1970324837569398,Kraft Heinz,"National Account Manager, Emerging Customers",2026-10-23,2026-10-24
 Kraft Heinz:ef1970324837599664,Kraft Heinz,"National Account Manager, Emerging Customers",2026-11-20,2026-11-20
+Kraft Heinz:ef1970324837684592,Kraft Heinz,Now Hiring Production Associate ($400 Sign- On Bonus!!),2026-12-23,2026-12-24
 Kraft Heinz:ef1970324837598398,Kraft Heinz,Operation Technician,2026-11-17,2026-11-18
 Kraft Heinz:ef1970324837573906,Kraft Heinz,Oscar Mayer Wienermobile Spokesperson,2026-11-05,2026-11-06
 Kraft Heinz:ef1970324837570665,Kraft Heinz,PSM Utility Coordinator,2026-10-26,2026-10-27
@@ -25117,6 +25205,7 @@ Kraft Heinz:ef1970324837655712,Kraft Heinz,Production Supervisor,2026-12-10,2026
 Kraft Heinz:ef1970324837567966,Kraft Heinz,Production Supervisor - 2nd Shift,2026-10-21,2026-10-22
 Kraft Heinz:ef1970324837596708,Kraft Heinz,Production Supervisor - 2nd Shift,2026-11-16,2026-11-16
 Kraft Heinz:ef1970324837598357,Kraft Heinz,Production Supervisor - 2nd Shift,2026-11-19,2026-11-20
+Kraft Heinz:ef1970324837672670,Kraft Heinz,Production Supervisor - Jacksonville,2026-12-23,2026-12-24
 Kraft Heinz:ef1970324837462173,Kraft Heinz,Production Supervisor 3rd shift,2026-11-06,2026-11-06
 Kraft Heinz:ef1970324837579000,Kraft Heinz,Production Supervisor 3rd shift,2026-11-06,2026-11-06
 Kraft Heinz:ef1970324837566667,Kraft Heinz,Production Supervisor- 2nd shift,2026-10-19,2026-10-19
@@ -40967,6 +41056,7 @@ Microsoft:ef1970393556925823,Microsoft,"Explore Program Engineering Internship O
 Microsoft:ef1970393557043444,Microsoft,FastTrack Process Program Manager,2026-11-23,2026-11-23
 Microsoft:ef1970393557073316,Microsoft,Federal AI Business Process Specialist,2026-11-20,2026-11-21
 Microsoft:ef1970393557132048,Microsoft,Federal Civilian AI - Business Solutions Leader,2026-12-18,2026-12-19
+Microsoft:ef1970393557115403,Microsoft,Fiber Delivery Engineer,2026-12-24,2026-12-24
 Microsoft:ef1970393557074526,Microsoft,Finance Director - Microsoft Federal,2026-11-20,2026-11-20
 Microsoft:ef1970393557041543,Microsoft,"Finance Director,  AI Applications, OPEX FP&A Lead",2026-10-19,2026-10-20
 Microsoft:ef1970393557051359,Microsoft,"Finance Director, Consumer Sales Finance",2026-11-06,2026-11-07
@@ -41584,6 +41674,7 @@ Microsoft:ef1970393557109352,Microsoft,Principal Technical Program Manager,2026-
 Microsoft:ef1970393557113267,Microsoft,Principal Technical Program Manager,2026-12-12,2026-12-12
 Microsoft:ef1970393557139029,Microsoft,Principal Technical Program Manager,2026-12-17,2026-12-17
 Microsoft:ef1970393557139403,Microsoft,Principal Technical Program Manager,2026-12-21,2026-12-22
+Microsoft:ef1970393557140202,Microsoft,Principal Technical Program Manager,2026-12-23,2026-12-24
 Microsoft:ef1970393557040547,Microsoft,Principal Technical Program Manager (TPM) - Enginering Operations,2026-10-16,2026-10-16
 Microsoft:ef1970393557050066,Microsoft,Principal Technical Program Manager (TPM) - Threat Response,2026-11-11,2026-11-12
 Microsoft:ef1970393557077559,Microsoft,Principal Technical Program Manager - AI Infrastructure,2026-11-25,2026-11-25
@@ -41641,6 +41732,7 @@ Microsoft:ef1970393557041573,Microsoft,Quantum Systems Stability & Sensitivity E
 Microsoft:ef1970393557044741,Microsoft,Quantum Technical Program Manager,2026-10-29,2026-10-29
 Microsoft:ef1970393557141677,Microsoft,Recruiter,2026-12-21,2026-12-21
 Microsoft:ef1970393557130765,Microsoft,"Recruiter, Copilot, Agents, and Platform",2026-12-15,2026-12-16
+Microsoft:ef1970393557140519,Microsoft,"Recruiter, Microsoft Engineering",2026-12-23,2026-12-24
 Microsoft:ef1970393557053899,Microsoft,"Recruitment Coordinator, Microsoft AI",2026-11-12,2026-11-12
 Microsoft:ef1970393557075185,Microsoft,Regional Commissioning Director - Texas & LATAM,2026-11-20,2026-11-20
 Microsoft:ef1970393557050670,Microsoft,Regional Construction Execution Manager,2026-11-20,2026-11-21
@@ -41774,6 +41866,7 @@ Microsoft:ef1970393557114696,Microsoft,Senior Business Development Manager,2026-
 Microsoft:ef1970393557136355,Microsoft,Senior Business Development Manager - Copilot,2026-12-17,2026-12-17
 Microsoft:ef1970393557131217,Microsoft,Senior Business Development Manager - Emerging Technology Ecosystem Development,2026-12-11,2026-12-12
 Microsoft:ef1970393557136331,Microsoft,Senior Business Development Manager - Health,2026-12-18,2026-12-19
+Microsoft:ef1970393557050766,Microsoft,Senior Business Manager,2026-12-23,2026-12-24
 Microsoft:ef1970393557050885,Microsoft,Senior Business Manager,2026-10-30,2026-10-31
 Microsoft:ef1970393557131450,Microsoft,Senior Business Manager,2026-12-16,2026-12-16
 Microsoft:ef1970393557076161,Microsoft,Senior Business Planner,2026-12-02,2026-12-03
@@ -41791,6 +41884,8 @@ Microsoft:ef1970393557079495,Microsoft,Senior Business Program Manager,2026-12-1
 Microsoft:ef1970393557095884,Microsoft,Senior Business Program Manager,2026-12-02,2026-12-03
 Microsoft:ef1970393557096077,Microsoft,Senior Business Program Manager,2026-12-02,2026-12-03
 Microsoft:ef1970393557133881,Microsoft,Senior Business Program Manager,2026-12-18,2026-12-19
+Microsoft:ef1970393557146913,Microsoft,Senior Business Program Manager,2026-12-23,2026-12-24
+Microsoft:ef1970393557147351,Microsoft,Senior Business Program Manager,2026-12-23,2026-12-24
 Microsoft:ef1970393556999304,Microsoft,Senior Business Program Manager - Security Strategy,2026-10-16,2026-10-16
 Microsoft:ef1970393557044615,Microsoft,Senior CAD Software Engineer,2026-10-26,2026-10-27
 Microsoft:ef1970393557041626,Microsoft,Senior CX Program Manager,2026-10-22,2026-10-23
@@ -41848,6 +41943,7 @@ Microsoft:ef1970393557114874,Microsoft,Senior Customer Experience Engineer,2026-
 Microsoft:ef1970393557114887,Microsoft,Senior Customer Experience Engineer,2026-12-11,2026-12-12
 Microsoft:ef1970393557132177,Microsoft,Senior Customer Experience Engineering Manager,2026-12-14,2026-12-15
 Microsoft:ef1970393556945411,Microsoft,Senior Customer Experience Program Manager,2026-11-18,2026-11-18
+Microsoft:ef1970393557140511,Microsoft,Senior Customer Experience Program Manager,2026-12-23,2026-12-24
 Microsoft:ef1970393557045326,Microsoft,Senior Customer Growth Manager,2026-10-29,2026-10-31
 Microsoft:ef1970393557044400,Microsoft,"Senior Customer Marketing and Campaigns Manager, Healthcare Solutions",2026-10-23,2026-10-24
 Microsoft:ef1970393557026853,Microsoft,Senior Customer Solution Engineer,2026-12-02,2026-12-03
@@ -42127,6 +42223,7 @@ Microsoft:ef1970393557014465,Microsoft,Senior Security Assurance Engineer - Mark
 Microsoft:ef1970393557053880,Microsoft,Senior Security Business Program Manager,2026-11-11,2026-11-12
 Microsoft:ef1970393557070145,Microsoft,Senior Security Engineer,2026-12-02,2026-12-03
 Microsoft:ef1970393557075199,Microsoft,Senior Security Engineer,2026-12-04,2026-12-04
+Microsoft:ef1970393557151067,Microsoft,Senior Security Engineer,2026-12-23,2026-12-24
 Microsoft:ef1970393557045475,Microsoft,"Senior Security Engineer - AI Experiences, Microsoft Edge",2026-12-10,2026-12-11
 Microsoft:ef1970393557042205,Microsoft,Senior Security Engineer - Microsoft Red Team,2026-10-27,2026-10-28
 Microsoft:ef1970393557076226,Microsoft,Senior Security Engineer - Penetration Tester - CTJ - Top Secret,2026-12-02,2026-12-03
@@ -45079,6 +45176,7 @@ OpenAI:ab9b2ea00e-f5ef-4542-b4cf-9f85a2930a1f,OpenAI,"Client Partner, Ads Soluti
 OpenAI:ab8a5a2dc0-adeb-40e3-a669-daa385dff393,OpenAI,"Client Partner, New Business - Ads Solutions",2026-11-19,2026-11-19
 OpenAI:ab329fe50f-7701-4f07-982d-a4e10cbec236,OpenAI,Client Platform Engineer,2026-10-15,2026-10-15
 OpenAI:ab76709e27-2fe8-4930-ac87-76a8ef484a67,OpenAI,Cloud GTM Program Lead,2026-11-24,2026-11-24
+OpenAI:abb01db220-69a4-4185-ada3-43a86acda6c6,OpenAI,Cloud Marketplace Deal Ops Lead,2026-12-24,2026-12-24
 OpenAI:ab8626eb56-6e29-427d-9e12-d1a8078b8e4d,OpenAI,"Commissioning Program Manager, Infrastructure Delivery",2026-08-10,2026-10-14
 OpenAI:ab91cf75be-a3c6-4f39-9623-f72186fd8553,OpenAI,"Commissioning Project Lead, Data Center Delivery",2026-08-10,2026-10-14
 OpenAI:ab2b4aa186-a90c-4e6c-a544-5f2cc8558525,OpenAI,Commissioning and Quality Program Manager,2026-10-29,2026-10-30
@@ -45409,6 +45507,7 @@ OpenAI:abc389205c-b163-402f-ab8f-674b7f260c9d,OpenAI,"Geotechnical Engineer, Dat
 OpenAI:ab9745f423-9048-48c0-8c57-639611b04abc,OpenAI,"Global Account Director, International Organisations, ME & LATAM",2026-09-24,2026-10-14
 OpenAI:ab6224a72e-16cc-49c2-8b8c-b87b001e6c61,OpenAI,Global Candidate Experience Manager,2026-10-19,2026-10-20
 OpenAI:ab811d3085-41fb-4e6d-8003-617fbde96818,OpenAI,Global Events Strategy & Operations Lead,2026-11-23,2026-11-23
+OpenAI:ab046e0795-a31d-4436-8cd2-e02b764e36b1,OpenAI,Global Head of AI Transformation Academy,2026-12-24,2026-12-24
 OpenAI:ab07fddd60-30a7-45fb-8564-f0ad1cd75716,OpenAI,"Global Head of Applied AI Engineering, SMB / Mid-Market",2026-11-24,2026-11-24
 OpenAI:ab8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39,OpenAI,Global Head of Education GTM,2026-10-13,2026-10-14
 OpenAI:ab60be7108-c540-4839-87a8-41f19a75c1ce,OpenAI,Global Head of Events,2026-09-22,2026-10-14
@@ -46209,6 +46308,7 @@ OpenAI:ab539aa9e9-76e0-4408-b47b-3bd569a81f91,OpenAI,"Technical Accounting Lead,
 OpenAI:ab3ee8aeab-aef0-44f7-918f-a0d6ca2fa928,OpenAI,Technical Certification Lead,2026-11-19,2026-11-20
 OpenAI:ab467da204-cd62-4e2d-ad7a-f3138f4f283b,OpenAI,Technical Commodity Manager - Robotics,2026-08-10,2026-10-14
 OpenAI:ab4dc968e0-933f-4081-a84f-c7597e92ad48,OpenAI,"Technical Enablement Lead, AI Deployment, EMEA",2026-12-15,2026-12-16
+OpenAI:ab782b0e3d-7ad3-46c9-98e2-d12af7710083,OpenAI,"Technical Intelligence Analyst, Data",2026-12-23,2026-12-24
 OpenAI:abe4d3b6d8-3db2-46aa-becf-0ca92f1a8799,OpenAI,"Technical Investigator, Misalignment",2026-12-09,2026-12-10
 OpenAI:ab4cbbf0b1-7c0b-4c42-bf38-48377f847e91,OpenAI,"Technical Lead Manager - Training Runtime, Data(set) Movement",2026-06-08,2026-10-14
 OpenAI:ab696bb5ff-f840-4a5e-928f-e338b52b2014,OpenAI,"Technical Operations Analyst, Automation & Evaluations",2026-11-16,2026-11-16
@@ -46369,6 +46469,7 @@ Oura:gh4424202009,Oura,"Senior Director, Assistant General Counsel for Internati
 Oura:gh4156667009,Oura,"Senior Director, Corporate Strategy",2026-02-26,2026-10-14
 Oura:gh4408620009,Oura,"Senior Director, Healthcare Partnerships",2026-09-17,2026-10-14
 Oura:gh4563476009,Oura,"Senior Director, Software Engineering, Agentic DevX",2026-12-22,2026-12-22
+Oura:gh4566446009,Oura,"Senior Engineer, Layout + ECAD",2026-12-23,2026-12-24
 Oura:gh4509861009,Oura,Senior Financial Analyst,2026-11-19,2026-11-19
 Oura:gh4535498009,Oura,Senior Financial Analyst,2026-12-09,2026-12-10
 Oura:gh4394908009,Oura,Senior Flex DFM Engineer,2026-09-04,2026-10-14
@@ -46422,6 +46523,7 @@ Oura:gh4459293009,Oura,Senior Product Quality Manager,2026-11-03,2026-11-03
 Oura:gh4476109009,Oura,"Senior Program Manager, Commercial Systems (Fixed Term)",2026-11-03,2026-11-04
 Oura:gh4363806009,Oura,Senior Regulatory Affairs Specialist,2026-08-13,2026-10-14
 Oura:gh4517895009,Oura,"Senior Research Project Manager, HW R&D",2026-11-23,2026-11-23
+Oura:gh4561719009,Oura,Senior Retail Account Manager,2026-12-23,2026-12-24
 Oura:gh4438255009,Oura,Senior Retail Account Manager EMEA,2026-10-15,2026-10-15
 Oura:gh4458625009,Oura,"Senior Retail Marketing Manager, LATAM",2026-10-20,2026-10-21
 Oura:gh4386015009,Oura,Senior SEC Reporting Accountant,2026-09-02,2026-10-14
@@ -47338,6 +47440,7 @@ Pure Storage:gh8027319,Pure Storage,Technical Design Architect - Data Management
 Pure Storage:gh8155627,Pure Storage,"Technical Lead, Flashblade//EXA",2026-10-07,2026-10-14
 Pure Storage:gh8201637,Pure Storage,"Technical Leader & CTO, National Security",2026-09-14,2026-10-14
 Pure Storage:gh8304567,Pure Storage,Technical Program Manager,2026-10-20,2026-10-21
+Pure Storage:gh8436794,Pure Storage,Technical Program Manager,2026-12-24,2026-12-24
 Pure Storage:gh8132068,Pure Storage,"Technical Program Manager, Cloud (Relocation to Prague, CZ)",2026-08-20,2026-10-14
 Pure Storage:gh8260070,Pure Storage,"Technical Program Manager, MFG Test Engineering",2026-10-08,2026-10-14
 Pure Storage:gh8023953,Pure Storage,"Technical Program Manager, Systems NPI",2026-06-25,2026-12-18
@@ -48430,6 +48533,7 @@ Quince:gh5451907008,Quince,"Copy of Sourcing Director, Dress & Skirt",2026-10-14
 Quince:gh5289745008,Quince,Copywriter - France,2026-10-09,2026-10-14
 Quince:gh5378537008,Quince,Creative Strategist,2026-12-04,2026-12-04
 Quince:gh5415868008,Quince,Creative Strategy Director - Kids & Baby or Furniture & Lighting,2026-12-10,2026-12-11
+Quince:gh5518969008,Quince,Customer Experience Category Specialist,2026-12-23,2026-12-24
 Quince:gh5436459008,Quince,Customer Experience Specialist,2026-09-28,2026-10-14
 Quince:gh5478345008,Quince,Customer Experience Specialist,2026-11-10,2026-11-10
 Quince:gh5422665008,Quince,Customer Experience Specialist - French Bilingual,2026-09-11,2026-10-14
@@ -50103,6 +50207,7 @@ Samsara:gh7612676,Samsara,Core Enterprise Account Executive MST/PST - Remote,202
 Samsara:gh8099250,Samsara,Core Enterprise Account Executive Midwest,2026-07-31,2026-10-15
 Samsara:gh7679100,Samsara,Core Enterprise Account Executive South East,2026-08-05,2026-10-15
 Samsara:gh7679053,Samsara,Core Enterprise Account Executive TOLA,2026-08-07,2026-10-14
+Samsara:gh8487570,Samsara,Counsel,2026-12-24,2026-12-24
 Samsara:gh8325219,Samsara,Creative Director,2026-12-02,2026-12-03
 Samsara:gh8282629,Samsara,Customer Success Account Manager - Basic,2026-11-05,2026-11-06
 Samsara:gh8355866,Samsara,Customer Success Account Manager - Digital,2026-11-05,2026-11-06
@@ -50307,6 +50412,7 @@ Samsara:gh8304697,Samsara,"Principal, R&D Learning Products & Enablement",2026-1
 Samsara:gh8214590,Samsara,Product Design (Mechanical Engineering) Co-Op,2026-11-15,2026-11-16
 Samsara:gh7960367,Samsara,Product Support Engineer III,2026-06-04,2026-10-14
 Samsara:gh8438515,Samsara,Product Support Engineer III,2026-12-23,2026-12-23
+Samsara:gh8433718,Samsara,"Program Manager, Finance – Order-to-Cash Escalations",2026-12-24,2026-12-24
 Samsara:gh7612978,Samsara,Public Sector Major Account Executive,2026-06-11,2026-10-14
 Samsara:gh8325481,Samsara,Public Sector Major Account Executive,2026-10-26,2026-10-27
 Samsara:gh8325483,Samsara,Public Sector Major Account Executive,2026-10-26,2026-10-27
@@ -50495,6 +50601,7 @@ Samsara:gh8247432,Samsara,Sr Offensive AI Security Engineer II,2026-10-01,2026-1
 Samsara:gh8264748,Samsara,Sr Offensive AI Security Engineer II,2026-10-08,2026-10-14
 Samsara:gh8223641,Samsara,"Sr Software Engineer I/II, Operational AI",2026-11-14,2026-11-14
 Samsara:gh8387609,Samsara,"Sr Software Engineer I/II, Operational AI",2026-11-14,2026-11-14
+Samsara:gh8393895,Samsara,Sr. Automation Engineer,2026-12-23,2026-12-24
 Samsara:gh8331168,Samsara,"Sr. Communications Manager, Product & Partnerships",2026-11-17,2026-11-18
 Samsara:gh7951885,Samsara,Sr. Content Developer,2026-06-30,2026-10-14
 Samsara:gh8289005,Samsara,Sr. Firmware Engineer II,2026-11-06,2026-11-07
@@ -50503,6 +50610,7 @@ Samsara:gh8374813,Samsara,Sr. Hardware Reliability Engineer,2026-11-13,2026-11-1
 Samsara:gh8331165,Samsara,Sr. Internal Communications Manager,2026-10-30,2026-10-31
 Samsara:gh8374913,Samsara,"Sr. Manager, Agents",2026-11-11,2026-11-12
 Samsara:gh8381399,Samsara,"Sr. Manager, Agents",2026-11-11,2026-11-12
+Samsara:gh8495108,Samsara,"Sr. Manager, Core Operations",2026-12-23,2026-12-24
 Samsara:gh7589195,Samsara,"Sr. Manager, Customer Success",2026-02-11,2026-10-14
 Samsara:gh7702368,Samsara,"Sr. Manager, Enterprise Customer Success - Select",2026-03-11,2026-10-23
 Samsara:gh8384752,Samsara,"Sr. Manager, Enterprise Customer Success - Select",2026-12-15,2026-12-16
@@ -50639,6 +50747,8 @@ Standard Bots:ab0d2a4071-1f95-46ca-9ada-a6728a237f4b,Standard Bots,Electrical En
 Standard Bots:ab2c9dcca5-ca27-45c9-a26b-7ebea84dbf36,Standard Bots,Electrical Engineering Manager (Onsite),2026-12-21,2026-12-21
 Standard Bots:abc929479b-1444-4caf-8e84-a0ae2d3055ab,Standard Bots,Electrical Engineering Manager (Onsite),2026-11-09,2026-11-09
 Standard Bots:ab7ea413c0-82ad-48c2-a706-2fa8d6dba91a,Standard Bots,Electronics Manufacturing Engineer,2026-09-23,2026-10-14
+Standard Bots:ab4aed48bd-f26f-44f2-ae9c-e8ae843d59ca,Standard Bots,Events Project Manager,2026-12-23,2026-12-24
+Standard Bots:abca8b887b-5932-471f-aad2-11bd9b78c7dc,Standard Bots,Head of Supply Chain,2026-12-23,2026-12-24
 Standard Bots:abeb948ca5-306f-464b-83b7-607c06139a33,Standard Bots,Implementation Sales Manager,2026-06-11,2026-10-14
 Standard Bots:ab583d6016-c343-4838-bc35-5f132b429db8,Standard Bots,Inside Sales Engineer,2026-10-15,2026-10-16
 Standard Bots:ab93cb3731-d5bd-4a02-be13-dc929a232d0f,Standard Bots,Internal Purchasing Specialist,2026-10-30,2026-10-31
@@ -50671,6 +50781,7 @@ Standard Bots:abdee3a47e-7634-46c9-947f-8f5aa23428a0,Standard Bots,Sales Enginee
 Standard Bots:abac970483-5eb1-4f34-848c-29bc5e6de78d,Standard Bots,"Seasonal Production Operations Associate (Glen Cove, NY)",2026-12-02,2026-12-03
 Standard Bots:aba3cd1d01-66a1-4d2d-9017-876532f4f68c,Standard Bots,Senior AI Research Engineer,2026-09-22,2026-10-14
 Standard Bots:ab0f10edc9-c87b-4c9e-b0ab-f6cc5be6af91,Standard Bots,Senior Applications Engineer (West Coast),2026-08-10,2026-10-14
+Standard Bots:ab3ec4141c-1b85-462c-8dfd-661570185457,Standard Bots,Senior Brand Designer,2026-12-23,2026-12-24
 Standard Bots:ab6fcc820c-738d-4402-9ffc-94e64744811f,Standard Bots,Senior Electrical Engineer (Hybrid),2026-12-21,2026-12-21
 Standard Bots:ab05715409-54f5-4e14-ba35-67f47b30d845,Standard Bots,Senior Electrical Engineer (On-site),2026-09-11,2026-10-14
 Standard Bots:abf5fe4e60-21c4-4de7-8f21-e8cae48e7d63,Standard Bots,Senior Electrical Engineer — Safety & Systems Integration (On-site),2026-10-29,2026-10-30
@@ -50700,6 +50811,7 @@ Standard Bots:ab1dd1b0a9-be50-4aca-b29e-7bd467e3d6c4,Standard Bots,Strategy & Op
 Standard Bots:ab530649a7-2179-4836-a0a5-62c3f9d87d86,Standard Bots,Technician,2026-09-29,2026-10-14
 Standard Bots:abcfb04df2-0b41-429d-bacd-4ea963397fbb,Standard Bots,Welding Sales Manager,2026-10-20,2026-10-21
 Starbucks:ef481081900541,Starbucks,"Director, Technology Strategy & Program Operations (Seattle, WA)",2026-12-18,2026-12-19
+Starbucks:ef481082547297,Starbucks,EHS senior coordinator,2026-12-23,2026-12-24
 Starbucks:ef481080178748,Starbucks,"EHS supervisor, 2nd shift",2026-11-10,2026-11-11
 Starbucks:ef481081232391,Starbucks,"IoT engineer II - ST, Seattle, WA",2026-10-23,2026-10-24
 Starbucks:ef481082135844,Starbucks,"IoT engineer II - ST, Seattle, WA",2026-11-30,2026-12-01
@@ -50731,6 +50843,7 @@ Starbucks:ef481082453190,Starbucks,"baker, Back of House - Empire State Building
 Starbucks:ef481081797807,Starbucks,"baker, Reserve Cafe - Chicago Roastery",2026-11-10,2026-11-10
 Starbucks:ef481082052459,Starbucks,"barista - Store# 00204, Clark and Diversey",2026-11-22,2026-11-23
 Starbucks:ef481082052506,Starbucks,"barista - Store# 00206, DICKENS",2026-11-22,2026-11-23
+Starbucks:ef481082712623,Starbucks,"barista - Store# 00233, CLARK & JACKSON",2026-12-23,2026-12-24
 Starbucks:ef481082486238,Starbucks,"barista - Store# 00254, COUNTY LINE & QUEBEC",2026-12-15,2026-12-16
 Starbucks:ef481081688686,Starbucks,"barista - Store# 00266, DOWNERS GROVE",2026-11-03,2026-11-04
 Starbucks:ef481082052344,Starbucks,"barista - Store# 00272, CLARK STREET",2026-11-22,2026-11-23
@@ -51163,6 +51276,7 @@ Starbucks:ef481081892470,Starbucks,"barista - Store# 07732, FRANKLIN PARK, 105 V
 Starbucks:ef481082685410,Starbucks,"barista - Store# 07750, FLOURTOWN",2026-12-22,2026-12-23
 Starbucks:ef481081761571,Starbucks,"barista - Store# 07753, ROUTE 9, MANALAPAN",2026-11-07,2026-11-08
 Starbucks:ef481081958312,Starbucks,"barista - Store# 07756, RED MILL COMMONS",2026-11-18,2026-11-19
+Starbucks:ef481082712595,Starbucks,"barista - Store# 07762, NATIONAL ZOO",2026-12-23,2026-12-24
 Starbucks:ef481081738733,Starbucks,"barista - Store# 07766, PRINCESS ANNE",2026-11-05,2026-11-06
 Starbucks:ef481082685319,Starbucks,"barista - Store# 07780, SWIFT CREEK",2026-12-22,2026-12-23
 Starbucks:ef481081738965,Starbucks,"barista - Store# 07793, MAYS LANDING - BLACK HORSE PIKE",2026-11-05,2026-11-06
@@ -51185,6 +51299,7 @@ Starbucks:ef481081688695,Starbucks,"barista - Store# 07888, FOREST & BARD",2026-
 Starbucks:ef481081852938,Starbucks,"barista - Store# 07889, POUGHKEEPSIE - SOUTH ROAD",2026-11-12,2026-11-13
 Starbucks:ef481082488447,Starbucks,"barista - Store# 07891, DRESHER",2026-12-15,2026-12-16
 Starbucks:ef481082052709,Starbucks,"barista - Store# 07894, LITTLE NECK",2026-11-22,2026-11-23
+Starbucks:ef481082712598,Starbucks,"barista - Store# 07907, KITTERY",2026-12-23,2026-12-24
 Starbucks:ef481081645386,Starbucks,"barista - Store# 07910, TOWER SQUARE",2026-11-01,2026-11-03
 Starbucks:ef481082249419,Starbucks,"barista - Store# 07911, INDEPENDENCE BLVD & INVESTORS PLACE",2026-12-03,2026-12-04
 Starbucks:ef481082486383,Starbucks,"barista - Store# 07913, GRANBY",2026-12-15,2026-12-16
@@ -51278,6 +51393,7 @@ Starbucks:ef481081761529,Starbucks,"barista - Store# 08417, 1800 NORTH FEDERAL H
 Starbucks:ef481081892386,Starbucks,"barista - Store# 08425, SAN JOSE & ST AUGUSTINE",2026-11-15,2026-11-16
 Starbucks:ef481081349085,Starbucks,"barista - Store# 08428, WESTSHORE & KENNEDY",2026-10-15,2026-10-17
 Starbucks:ef481082684984,Starbucks,"barista - Store# 08436, FLAMINGO RD & SHERIDAN ST",2026-12-22,2026-12-23
+Starbucks:ef481082712616,Starbucks,"barista - Store# 08437, WATERS & ANDERSON",2026-12-23,2026-12-24
 Starbucks:ef481082486063,Starbucks,"barista - Store# 08440, MARKETPLACE SHOPPING CENTER",2026-12-15,2026-12-16
 Starbucks:ef481082092843,Starbucks,"barista - Store# 08444, BELLEVUE - HWY 100",2026-11-24,2026-11-25
 Starbucks:ef481082487219,Starbucks,"barista - Store# 08447, ENTERPRISE & MCMULLEN BOOTH",2026-12-15,2026-12-16
@@ -51531,6 +51647,7 @@ Starbucks:ef481082303370,Starbucks,"barista - Store# 09710, WATERFALL SHOPPES",2
 Starbucks:ef481082247459,Starbucks,"barista - Store# 09711, SUPERIOR & 4TH",2026-12-03,2026-12-04
 Starbucks:ef481082289020,Starbucks,"barista - Store# 09716, LOUDON ROAD",2026-12-07,2026-12-08
 Starbucks:ef481082247891,Starbucks,"barista - Store# 09724, HERMISTON",2026-12-03,2026-12-04
+Starbucks:ef481082712620,Starbucks,"barista - Store# 09729, JOE BATTLE & MONTWOOD",2026-12-23,2026-12-24
 Starbucks:ef481082247345,Starbucks,"barista - Store# 09730, LEHI - MAIN ST AMD I-15",2026-12-03,2026-12-04
 Starbucks:ef481082486688,Starbucks,"barista - Store# 09733, SEATTLE PREMIUM OUTLETS - NORTH",2026-12-15,2026-12-16
 Starbucks:ef481081877354,Starbucks,"barista - Store# 09736, STORY & KING",2026-11-14,2026-11-15
@@ -51693,6 +51810,7 @@ Starbucks:ef481081931993,Starbucks,"barista - Store# 10451, JOLIET-JEFFERSON & C
 Starbucks:ef481082092738,Starbucks,"barista - Store# 10466, HALL & NIMBUS",2026-11-24,2026-11-25
 Starbucks:ef481082052587,Starbucks,"barista - Store# 10467, YOUNGS BAY PLAZA",2026-11-22,2026-11-23
 Starbucks:ef481082091616,Starbucks,"barista - Store# 10469, GAFFNEY",2026-11-24,2026-11-25
+Starbucks:ef481082712626,Starbucks,"barista - Store# 10470, LOOP 410 & HWY 151",2026-12-23,2026-12-24
 Starbucks:ef481082289123,Starbucks,"barista - Store# 10475, KENT MERIDIAN SHOPPING CENTER",2026-12-07,2026-12-08
 Starbucks:ef481081721817,Starbucks,"barista - Store# 10480, WASHINGTON&GREENWING",2026-11-04,2026-11-06
 Starbucks:ef481082289057,Starbucks,"barista - Store# 10485, I-540 & PLEASANT GROVE",2026-12-07,2026-12-08
@@ -51747,6 +51865,7 @@ Starbucks:ef481082052536,Starbucks,"barista - Store# 10981, FM423 & ELDORADO PKW
 Starbucks:ef481081688639,Starbucks,"barista - Store# 10985, HULL AND COURTHOUSE",2026-11-03,2026-11-04
 Starbucks:ef481081348953,Starbucks,"barista - Store# 10991, I 30 & ALCOA",2026-10-15,2026-10-17
 Starbucks:ef481082444276,Starbucks,"barista - Store# 11043, CORDOVA MALL",2026-12-14,2026-12-16
+Starbucks:ef481082712629,Starbucks,"barista - Store# 11076, BERMUDA SQUARE",2026-12-23,2026-12-24
 Starbucks:ef481082247775,Starbucks,"barista - Store# 11080, LAKESIDE",2026-12-03,2026-12-04
 Starbucks:ef481082265472,Starbucks,"barista - Store# 11109, WILDCAT RESERVE & FAIRVIEW - CO",2026-12-05,2026-12-06
 Starbucks:ef481082250404,Starbucks,"barista - Store# 11122, CORNER STONE PLAZA",2026-12-03,2026-12-04
@@ -51767,6 +51886,7 @@ Starbucks:ef481082303459,Starbucks,"barista - Store# 11202, INT'L BLVD & BENTONV
 Starbucks:ef481082303321,Starbucks,"barista - Store# 11203, NOLENSVILLE & CONCORD",2026-12-07,2026-12-08
 Starbucks:ef481082685145,Starbucks,"barista - Store# 11208, TYSONS ON THE PLAZA LEVEL 2",2026-12-22,2026-12-23
 Starbucks:ef481082247779,Starbucks,"barista - Store# 11209, SPARTAN SQUARE",2026-12-03,2026-12-04
+Starbucks:ef481082712614,Starbucks,"barista - Store# 11212, PLAZA 525- MUKILTEO",2026-12-23,2026-12-24
 Starbucks:ef481082069333,Starbucks,"barista - Store# 11246, ALAMEDA & IRONTON - AURORA",2026-11-23,2026-11-25
 Starbucks:ef481082052718,Starbucks,"barista - Store# 11248, SR 70 & I-75",2026-11-22,2026-11-23
 Starbucks:ef481082355671,Starbucks,"barista - Store# 11252, ULMERTON & STARKEY",2026-12-09,2026-12-11
@@ -51824,6 +51944,7 @@ Starbucks:ef481082652518,Starbucks,"barista - Store# 11682, US 19 & CURLEW RD-PA
 Starbucks:ef481081738880,Starbucks,"barista - Store# 11690, FRANKLIN, NJ",2026-11-05,2026-11-06
 Starbucks:ef481081469350,Starbucks,"barista - Store# 11709, MAUMELLE & AUDUBON",2026-10-24,2026-10-26
 Starbucks:ef481081982295,Starbucks,"barista - Store# 11736, 50TH & MADISON",2026-11-19,2026-11-20
+Starbucks:ef481082712594,Starbucks,"barista - Store# 11790, BOLINGBROOK-RTE 53 & REMINGTON",2026-12-23,2026-12-24
 Starbucks:ef481082265289,Starbucks,"barista - Store# 11796, HWY 329 & 171",2026-12-05,2026-12-06
 Starbucks:ef481081852826,Starbucks,"barista - Store# 11804, SR-N & HAWK RIDGE",2026-11-12,2026-11-13
 Starbucks:ef481082246858,Starbucks,"barista - Store# 11824, CARLYLE CENTER",2026-12-03,2026-12-04
@@ -51860,6 +51981,7 @@ Starbucks:ef481081629572,Starbucks,"barista - Store# 13386, ROXBOROUGH",2026-10-
 Starbucks:ef481081830904,Starbucks,"barista - Store# 13389, 360 & CAMP WISDOM",2026-11-11,2026-11-12
 Starbucks:ef481082246914,Starbucks,"barista - Store# 13391, 600 SOUTH & 200 WEST, SALT LAKE CITY",2026-12-03,2026-12-04
 Starbucks:ef481082303359,Starbucks,"barista - Store# 13393, BELOIT-MILWAUKEE & BRANIGAN",2026-12-07,2026-12-08
+Starbucks:ef481082712611,Starbucks,"barista - Store# 13401, MAIN & BERNAL - SALINAS",2026-12-23,2026-12-24
 Starbucks:ef481082685325,Starbucks,"barista - Store# 13407, CLEVELAND HWY & NORTH BYPASS",2026-12-22,2026-12-23
 Starbucks:ef481082685297,Starbucks,"barista - Store# 13420, HWY 83 & WESTGATE",2026-12-22,2026-12-23
 Starbucks:ef481081372225,Starbucks,"barista - Store# 13426, HWY 287 AND ARAPAHOE-ERIE",2026-10-18,2026-10-20
@@ -51988,6 +52110,7 @@ Starbucks:ef481082444262,Starbucks,"barista - Store# 17211, TRESIDDER MEMORIAL U
 Starbucks:ef481082265415,Starbucks,"barista - Store# 17224, KINGS HWY - MIDWOOD",2026-12-05,2026-12-06
 Starbucks:ef481082051891,Starbucks,"barista - Store# 17294, STONEBRIDGE",2026-11-22,2026-11-23
 Starbucks:ef481081931928,Starbucks,"barista - Store# 17343, SMITHFIELD, PUTNAM PIKE",2026-11-17,2026-11-18
+Starbucks:ef481082712608,Starbucks,"barista - Store# 17354, KENTWOOD - KALAMAZOO ST & M-6",2026-12-23,2026-12-24
 Starbucks:ef481082051893,Starbucks,"barista - Store# 17371, JACKSON & JACKSON",2026-11-22,2026-11-23
 Starbucks:ef481082069303,Starbucks,"barista - Store# 17388, SARATOGA SHOPPING CENTER",2026-11-23,2026-11-25
 Starbucks:ef481081877367,Starbucks,"barista - Store# 17416, BROOKHURST & STANFORD",2026-11-14,2026-11-15
@@ -52041,6 +52164,7 @@ Starbucks:ef481081329927,Starbucks,"barista - Store# 19871, SR 520 & GOODWIN",20
 Starbucks:ef481082226165,Starbucks,"barista - Store# 19892, DIVISION PLACE",2026-12-02,2026-12-04
 Starbucks:ef481081910123,Starbucks,"barista - Store# 20001, MESA RIDGE PKWY & FOUNTAIN MESA",2026-11-16,2026-11-17
 Starbucks:ef481082092489,Starbucks,"barista - Store# 20002, 12TH STREET & N. WASHINGTON",2026-11-24,2026-11-25
+Starbucks:ef481082712586,Starbucks,"barista - Store# 20134, HWY 6 & HWY 35",2026-12-23,2026-12-24
 Starbucks:ef481082685290,Starbucks,"barista - Store# 20135, I-35 & EVERMAN",2026-12-22,2026-12-23
 Starbucks:ef481082247186,Starbucks,"barista - Store# 20136, BOHEMIA-VETS HWY & JOHNSON AVE",2026-12-03,2026-12-04
 Starbucks:ef481082052465,Starbucks,"barista - Store# 20139, HASLEY CANYON & COMMERCE CENTER",2026-11-22,2026-11-23
@@ -52066,6 +52190,7 @@ Starbucks:ef481082289066,Starbucks,"barista - Store# 21035, BIG ISLAND-HILO",202
 Starbucks:ef481082247764,Starbucks,"barista - Store# 21040, MAUI-PUKALANI",2026-12-03,2026-12-04
 Starbucks:ef481082303373,Starbucks,"barista - Store# 21048, OAHU-HAWAII KAI TOWN CENTER",2026-12-07,2026-12-08
 Starbucks:ef481082052092,Starbucks,"barista - Store# 21050, BIG ISLAND - HENRY ST. SHOP",2026-11-22,2026-11-23
+Starbucks:ef481082712583,Starbucks,"barista - Store# 21053, OAHU-STADIUM MARKET PLACE",2026-12-23,2026-12-24
 Starbucks:ef481082247121,Starbucks,"barista - Store# 21061, OAHU-LANIAKEA CTR",2026-12-03,2026-12-04
 Starbucks:ef481082248955,Starbucks,"barista - Store# 21072, PEARL CITY SHOPS",2026-12-03,2026-12-04
 Starbucks:ef481082051876,Starbucks,"barista - Store# 21142, EUCLID & SCHAEFER, CHINO",2026-11-22,2026-11-23
@@ -52144,6 +52269,7 @@ Starbucks:ef481082280336,Starbucks,"barista - Store# 23832, SIGNING STORE, 6TH A
 Starbucks:ef481082226186,Starbucks,"barista - Store# 23875, LENOIR CITY - HWY 321 AND KELSEY LN",2026-12-02,2026-12-04
 Starbucks:ef481081932032,Starbucks,"barista - Store# 23896, FM 685 & US 79",2026-11-17,2026-11-18
 Starbucks:ef481082684963,Starbucks,"barista - Store# 23905, 19TH AVE & THUNDERBIRD, PHOENIX",2026-12-22,2026-12-23
+Starbucks:ef481082712613,Starbucks,"barista - Store# 23917, CHEEKTOWAGA-BUFFALO AIRPORT",2026-12-23,2026-12-24
 Starbucks:ef481082249251,Starbucks,"barista - Store# 23962, Blue Bell",2026-12-03,2026-12-04
 Starbucks:ef481082247960,Starbucks,"barista - Store# 24030, ANTELOPE BLVD.",2026-12-03,2026-12-04
 Starbucks:ef481082247762,Starbucks,"barista - Store# 24031, CONTRA COSTA BLVD & CONCORD AVE",2026-12-03,2026-12-04
@@ -52296,6 +52422,7 @@ Starbucks:ef481082685241,Starbucks,"barista - Store# 48198, BURTON & ROSEMONT",2
 Starbucks:ef481082052235,Starbucks,"barista - Store# 48339, Pico & Grand, Los Angeles",2026-11-22,2026-11-23
 Starbucks:ef481082248078,Starbucks,"barista - Store# 48344, Rochester, Farmington Road",2026-12-03,2026-12-04
 Starbucks:ef481082052024,Starbucks,"barista - Store# 48420, ROCK ROW",2026-11-22,2026-11-23
+Starbucks:ef481082712605,Starbucks,"barista - Store# 48569, SEYMOUR - US-50 & I-65",2026-12-23,2026-12-24
 Starbucks:ef481082265187,Starbucks,"barista - Store# 48574, HARBOR & BREA, FULLERTON",2026-12-05,2026-12-06
 Starbucks:ef481082488339,Starbucks,"barista - Store# 48616, 62ND AND BANGERTER",2026-12-15,2026-12-16
 Starbucks:ef481081761524,Starbucks,"barista - Store# 48677, BALBOA & LASSEN",2026-11-07,2026-11-08
@@ -52420,6 +52547,7 @@ Starbucks:ef481082248011,Starbucks,"barista - Store# 53948, ATLANTIC & ARTESIA",
 Starbucks:ef481082249314,Starbucks,"barista - Store# 53951, VERDUGO & HOLLYWOOD",2026-12-03,2026-12-04
 Starbucks:ef481082247746,Starbucks,"barista - Store# 53956, HWY 99 & MAIN",2026-12-03,2026-12-04
 Starbucks:ef481081852802,Starbucks,"barista - Store# 53980, 2401 ARAMINGO AVE., PORT RICHMOND",2026-11-12,2026-11-13
+Starbucks:ef481082712610,Starbucks,"barista - Store# 54057, PAWLEYS ISLAND",2026-12-23,2026-12-24
 Starbucks:ef481082247135,Starbucks,"barista - Store# 54058, BELLS HWY & MT. CARMEL RD",2026-12-03,2026-12-04
 Starbucks:ef481082250339,Starbucks,"barista - Store# 54115, MAIN ST & BAPTIST DR",2026-12-03,2026-12-04
 Starbucks:ef481081688719,Starbucks,"barista - Store# 54127, MAULDIN S MAIN & BUTLER",2026-11-03,2026-11-04
@@ -52549,6 +52677,7 @@ Starbucks:ef481082487232,Starbucks,"barista - Store# 57777, GRAND & AMAR",2026-1
 Starbucks:ef481082248833,Starbucks,"barista - Store# 57818, HIGHWAY 153 AND 3 BRIDGES",2026-12-03,2026-12-04
 Starbucks:ef481081877360,Starbucks,"barista - Store# 57885, E. MAIN (290) & S. EAGLE ST.",2026-11-14,2026-11-15
 Starbucks:ef481081812134,Starbucks,"barista - Store# 57887, E MAIN ST. & S. 1ST",2026-11-10,2026-11-11
+Starbucks:ef481082712617,Starbucks,"barista - Store# 57889, JORDAN CREEK PKWY & WESTOWN PKWY",2026-12-23,2026-12-24
 Starbucks:ef481082250452,Starbucks,"barista - Store# 57943, BAKERY SQUARE, PENN AVE",2026-12-03,2026-12-04
 Starbucks:ef481082247881,Starbucks,"barista - Store# 57958, STEARNS & 118",2026-12-03,2026-12-04
 Starbucks:ef481081645384,Starbucks,"barista - Store# 57997, PRINCE & COLONIAL",2026-11-01,2026-11-03
@@ -52740,6 +52869,7 @@ Starbucks:ef481081830911,Starbucks,"barista - Store# 62879, MARICAMP & SE 36TH",
 Starbucks:ef481082265400,Starbucks,"barista - Store# 62907, PICKUP - YONKERS, SAWYER PLACE",2026-12-05,2026-12-06
 Starbucks:ef481082265087,Starbucks,"barista - Store# 62913, US-62 & ANGUS LANE",2026-12-05,2026-12-06
 Starbucks:ef481081395401,Starbucks,"barista - Store# 62914, LAKE GEORGE OUTLETS",2026-10-20,2026-10-22
+Starbucks:ef481082712622,Starbucks,"barista - Store# 62954, MT. VERNON",2026-12-23,2026-12-24
 Starbucks:ef481082051862,Starbucks,"barista - Store# 62996, HWY 105 AND LONE STAR",2026-11-22,2026-11-23
 Starbucks:ef481081958334,Starbucks,"barista - Store# 63037, RT 69 & 14TH STREET",2026-11-18,2026-11-19
 Starbucks:ef481082091645,Starbucks,"barista - Store# 63038, E KANSAS & US50",2026-11-24,2026-11-25
@@ -52754,6 +52884,7 @@ Starbucks:ef481082247916,Starbucks,"barista - Store# 63220, I-40 & HENDERSONVILL
 Starbucks:ef481082265362,Starbucks,"barista - Store# 63247, HOLGER WY & N. 1ST ST",2026-12-05,2026-12-06
 Starbucks:ef481082684976,Starbucks,"barista - Store# 63397, WINDHAM MALL",2026-12-22,2026-12-23
 Starbucks:ef481082303416,Starbucks,"barista - Store# 63449, NORTH RIDGEVILLE & LORAIN ROAD",2026-12-07,2026-12-08
+Starbucks:ef481082712592,Starbucks,"barista - Store# 63521, TONAWANDA, DELAWARE AVE",2026-12-23,2026-12-24
 Starbucks:ef481082303369,Starbucks,"barista - Store# 63530, I-185 & MACON",2026-12-07,2026-12-08
 Starbucks:ef481081469339,Starbucks,"barista - Store# 63556, BELVEDERE RD & S. DIXIE HWY",2026-10-24,2026-10-26
 Starbucks:ef481081645390,Starbucks,"barista - Store# 63640, HWY 14 AND MAIN ST",2026-11-01,2026-11-03
@@ -52899,6 +53030,7 @@ Starbucks:ef481081910119,Starbucks,"barista - Store# 68276, 11TH & MACARTHUR",20
 Starbucks:ef481082265302,Starbucks,"barista - Store# 68296, I-35 & W DEL MAR BLVD",2026-12-05,2026-12-06
 Starbucks:ef481082265265,Starbucks,"barista - Store# 68298, N MAIN ST at MALLARD LN",2026-12-05,2026-12-06
 Starbucks:ef481081830908,Starbucks,"barista - Store# 68381, ASBURY, WEST RIDGE ROAD",2026-11-11,2026-11-12
+Starbucks:ef481082712588,Starbucks,"barista - Store# 68387, 60TH ST AND ANNIKA AVE",2026-12-23,2026-12-24
 Starbucks:ef481081852960,Starbucks,"barista - Store# 68495, MASSAPEQUA- 5500 SUNRISE HWY",2026-11-12,2026-11-13
 Starbucks:ef481081645434,Starbucks,"barista - Store# 68496, PHOENIX, OR",2026-11-01,2026-11-03
 Starbucks:ef481081761517,Starbucks,"barista - Store# 68498, CRESTVIEW & HWY 99 - NEWBERG",2026-11-07,2026-11-08
@@ -52982,6 +53114,7 @@ Starbucks:ef481082052238,Starbucks,"barista - Store# 70782, HERMITAGE, E. STATE 
 Starbucks:ef481082685056,Starbucks,"barista - Store# 70783, 15 MILE & GRATIOT AVE",2026-12-22,2026-12-23
 Starbucks:ef481081329903,Starbucks,"barista - Store# 70848, WASHBURN WAY - KLAMATH FALLS",2026-10-14,2026-10-16
 Starbucks:ef481082250325,Starbucks,"barista - Store# 70850, HWY 59 & OLIVE AVE.",2026-12-03,2026-12-04
+Starbucks:ef481082712607,Starbucks,"barista - Store# 70894, 27TH AND YANKEE HILL",2026-12-23,2026-12-24
 Starbucks:ef481081688710,Starbucks,"barista - Store# 70895, 144TH AND STONY BROOK",2026-11-03,2026-11-04
 Starbucks:ef481082289230,Starbucks,"barista - Store# 70945, NORTH ANDOVER, OSGOOD ST",2026-12-07,2026-12-08
 Starbucks:ef481082486140,Starbucks,"barista - Store# 70981, W NEW HOPE DR & BAGDAD RD",2026-12-15,2026-12-16
@@ -52998,6 +53131,7 @@ Starbucks:ef481082288926,Starbucks,"barista - Store# 71193, ASHLAND, UNION ST",2
 Starbucks:ef481081738935,Starbucks,"barista - Store# 71235, LEESTOWN RD & LUCILLE DR",2026-11-05,2026-11-06
 Starbucks:ef481082685085,Starbucks,"barista - Store# 71286, SHILOH AND MONAD - BILLINGS",2026-12-22,2026-12-23
 Starbucks:ef481082288917,Starbucks,"barista - Store# 71288, I-45 AND 5TH",2026-12-07,2026-12-08
+Starbucks:ef481082712633,Starbucks,"barista - Store# 71300, HWY 49 & PEACHTREE PKWY",2026-12-23,2026-12-24
 Starbucks:ef481082289087,Starbucks,"barista - Store# 71301, S AMERICAS AVE & ALAMEDA AVE",2026-12-07,2026-12-08
 Starbucks:ef481081892375,Starbucks,"barista - Store# 71308, W. 1ST STREET & S. 25 MILE AVE",2026-11-15,2026-11-16
 Starbucks:ef481081852791,Starbucks,"barista - Store# 71332, 14TH STREET E AND E. DIEHL",2026-11-12,2026-11-13
@@ -53223,6 +53357,7 @@ Starbucks:ef481082303342,Starbucks,"barista - Store# 87901, MONTE VISTA & ARROW 
 Starbucks:ef481082652647,Starbucks,"barista - Store# 88020, BECKHAM & 2ND",2026-12-21,2026-12-22
 Starbucks:ef481082685458,Starbucks,"barista - Store# 88042, 10TH ST  & AUBURN (THE DISTRICT)",2026-12-22,2026-12-23
 Starbucks:ef481081739005,Starbucks,"barista - Store# 88724, HWY 114 & WOLFF CROSSING",2026-11-05,2026-11-06
+Starbucks:ef481082698118,Starbucks,"barista - Store# 91245, HARDING PIKE & WHITE BRIDGE RD",2026-12-23,2026-12-24
 Starbucks:ef481081541821,Starbucks,"barista operations lead, Reserve Cafe- Chicago Roastery",2026-10-27,2026-10-28
 Starbucks:ef481081779600,Starbucks,"barista, Experience Bar - Chicago Roastery",2026-11-09,2026-11-10
 Starbucks:ef481082283791,Starbucks,"barista, Main Bar - Chicago Reserve Roastery",2026-12-07,2026-12-08
@@ -53238,6 +53373,7 @@ Starbucks:ef481081398676,Starbucks,"business analysis manager, Licensed Coffeeho
 Starbucks:ef481080717660,Starbucks,"category manager, U.S. Roasteries",2026-12-18,2026-12-19
 Starbucks:ef481081660663,Starbucks,"category sourcing manager,  Technology/Hardware  (Nashville, TN)",2026-11-10,2026-11-11
 Starbucks:ef481082363728,Starbucks,coffee & tea education lead - Global Coffee and Tea,2026-12-10,2026-12-11
+Starbucks:ef481082715330,Starbucks,"coffeehouse coach - Store #246, 30th & Arapahoe",2026-12-24,2026-12-24
 Starbucks:ef481082450016,Starbucks,coffeehouse coach 83726: Steubenville OH,2026-12-15,2026-12-16
 Starbucks:ef481082363245,Starbucks,"coffeehouse coach, Store 77916, Thomaston ME",2026-12-10,2026-12-11
 Starbucks:ef481082416550,Starbucks,"coffeehouse consultant, Strategic Partnerships - Licensed Coffeehouses (remote based - U.S., Central Northeast)",2026-12-15,2026-12-16
@@ -53326,6 +53462,7 @@ Starbucks:ef481082068233,Starbucks,engineer senior,2026-11-30,2026-12-01
 Starbucks:ef481079370103,Starbucks,"engineer senior, SRE - ST",2026-11-10,2026-11-10
 Starbucks:ef481079614054,Starbucks,"engineer sr (Java Springboot)- Hybrid, Seattle WA",2026-11-09,2026-11-10
 Starbucks:ef481078749702,Starbucks,engineer sr - Corporate and Manufacturing Networking – Global Technology,2026-11-11,2026-11-11
+Starbucks:ef481082683798,Starbucks,"engineer sr - Fraud Prevention; Seattle, WA",2026-12-23,2026-12-24
 Starbucks:ef481063591762,Starbucks,engineer sr - ST (Hybrid) Seattle WA,2026-11-11,2026-11-11
 Starbucks:ef481079183633,Starbucks,"engineer sr - Web & Mobile (Nashville, TN - U.S.)",2026-10-19,2026-10-20
 Starbucks:ef481082338162,Starbucks,"engineer sr — Unified Commerce Platform (UCP)- ST, Seattle, WA",2026-12-16,2026-12-17
@@ -53362,6 +53499,7 @@ Starbucks:ef481081611493,Starbucks,legal practice assistant,2026-11-01,2026-11-0
 Starbucks:ef481082379345,Starbucks,"loader technician, 1st shift",2026-12-15,2026-12-16
 Starbucks:ef481082627912,Starbucks,"logistics coordinator, Distribution,  2nd shift- 4:45pm – 3:30am",2026-12-22,2026-12-22
 Starbucks:ef481082338161,Starbucks,"logistics network analyst, Logistics Solutions",2026-12-10,2026-12-11
+Starbucks:ef481082704961,Starbucks,"machine operator I, 12-hour Rotating Shift",2026-12-24,2026-12-24
 Starbucks:ef481081319886,Starbucks,"machine operator I, 2nd shift",2026-10-15,2026-10-16
 Starbucks:ef481081404134,Starbucks,"machine operator, 2nd shift",2026-10-22,2026-10-23
 Starbucks:ef481081777977,Starbucks,"machine operator, Coffee 3rd shift",2026-11-09,2026-11-09
@@ -53423,6 +53561,7 @@ Starbucks:ef481080741022,Starbucks,"principal, Business Operations - Coffeehouse
 Starbucks:ef481081264468,Starbucks,"principal, Business Operations - Coffeehouse Future Operating Model (ID: 260070344)",2026-12-15,2026-12-16
 Starbucks:ef481081543225,Starbucks,"principal, International Digital Strategy & Enablement",2026-10-28,2026-10-29
 Starbucks:ef481081964514,Starbucks,"principal, Operations Finance & Retail Performance",2026-11-19,2026-11-19
+Starbucks:ef481082666719,Starbucks,"principal, PRO (HR) Process & Technology Transformation",2026-12-24,2026-12-24
 Starbucks:ef481081995430,Starbucks,"principal, Tax Technology",2026-11-30,2026-12-01
 Starbucks:ef481082338156,Starbucks,"principal, digital product manager, Global Digital Commerce",2026-12-18,2026-12-19
 Starbucks:ef481081966039,Starbucks,"process operator, 12-hour Rotating Shift",2026-11-19,2026-11-20
@@ -53432,6 +53571,7 @@ Starbucks:ef481080852315,Starbucks,"product safety & quality advisor, senior, Fo
 Starbucks:ef481077719147,Starbucks,"production pastry cook I, Starbucks Reserve Kitchen Chicago",2026-12-05,2026-12-05
 Starbucks:ef481081618049,Starbucks,"program lead, Facilities Standards",2026-11-03,2026-11-04
 Starbucks:ef481081232392,Starbucks,"program manager - Construction (Nashville, TN - U.S.)",2026-10-16,2026-10-17
+Starbucks:ef481080882301,Starbucks,program manager - Facilities Services,2026-12-23,2026-12-24
 Starbucks:ef481081455318,Starbucks,"program manager, Coffee Initiatives/Excellence - International",2026-10-28,2026-10-29
 Starbucks:ef481082338160,Starbucks,"program manager, Data, AI & Cloud (Seattle, WA)",2026-12-11,2026-12-12
 Starbucks:ef481082288698,Starbucks,"program manager, Enterprise Capabilities & Enablement",2026-12-15,2026-12-16
@@ -53455,6 +53595,7 @@ Starbucks:ef481081388016,Starbucks,"senior accountant, International & Channel D
 Starbucks:ef481082338153,Starbucks,"senior administrative assistant, International Retail Operations & Coffee (IROC) and Global Coffee",2026-12-10,2026-12-11
 Starbucks:ef481080733462,Starbucks,"senior administrative assistant, Nashville",2026-11-02,2026-11-03
 Starbucks:ef481082310992,Starbucks,"senior aircraft maintenance technician, Starbucks Aviation",2026-12-09,2026-12-10
+Starbucks:ef481082556519,Starbucks,"senior application developer, FinOps Platform & Cloud Cost Insights (Seattle, WA)",2026-12-23,2026-12-24
 Starbucks:ef481080882298,Starbucks,"senior brand manager, U.S. Roasteries",2026-12-22,2026-12-22
 Starbucks:ef481081820258,Starbucks,"senior business analyst, Global Digital Commerce",2026-12-18,2026-12-18
 Starbucks:ef481080822567,Starbucks,"senior cybersecurity incident response engineer (Remote, US)",2026-12-07,2026-12-08
@@ -53552,6 +53693,7 @@ Starbucks:ef481081306319,Starbucks,"shift supervisor - Store# 00367, SKAGIT VALL
 Starbucks:ef481081738968,Starbucks,"shift supervisor - Store# 00391, WENATCHEE MISSION & MILLER",2026-11-05,2026-11-06
 Starbucks:ef481081892465,Starbucks,"shift supervisor - Store# 00394, AURORA VILLAGE DT",2026-11-15,2026-11-16
 Starbucks:ef481081910094,Starbucks,"shift supervisor - Store# 00418, TIGARD TOWNE SQUARE",2026-11-16,2026-11-17
+Starbucks:ef481082712621,Starbucks,"shift supervisor - Store# 00440, LAKE OSWEGO",2026-12-23,2026-12-24
 Starbucks:ef481082051900,Starbucks,"shift supervisor - Store# 00507, HANCOCK PARK",2026-11-22,2026-11-23
 Starbucks:ef481081761594,Starbucks,"shift supervisor - Store# 00523, BURLINGAME",2026-11-07,2026-11-08
 Starbucks:ef481081769415,Starbucks,"shift supervisor - Store# 00541, YORBA LINDA BLVD & KRAEMER",2026-11-08,2026-11-09
@@ -53617,6 +53759,7 @@ Starbucks:ef481081792907,Starbucks,"shift supervisor - Store# 02668, 173RD & CEN
 Starbucks:ef481082052460,Starbucks,"shift supervisor - Store# 02699, HWY 67 & HEARTLAND",2026-11-22,2026-11-23
 Starbucks:ef481081688691,Starbucks,"shift supervisor - Store# 02711, SKOKIE SWIFT - DEMPSTER & NILES",2026-11-03,2026-11-04
 Starbucks:ef481082012670,Starbucks,"shift supervisor - Store# 02719, S. WASHINGTON AND W. ARBOR",2026-11-21,2026-11-22
+Starbucks:ef481082712580,Starbucks,"shift supervisor - Store# 02724, LIMA & LUDWIG",2026-12-23,2026-12-24
 Starbucks:ef481082012699,Starbucks,"shift supervisor - Store# 02725, PENDLETON PIKE & SUNNYSIDE",2026-11-21,2026-11-22
 Starbucks:ef481081739184,Starbucks,"shift supervisor - Store# 02730, PROSPECT AND SANDERS",2026-11-05,2026-11-06
 Starbucks:ef481082012686,Starbucks,"shift supervisor - Store# 02742, TELEGRAPH & CHICAGO",2026-11-21,2026-11-22
@@ -53933,6 +54076,7 @@ Starbucks:ef481081738752,Starbucks,"shift supervisor - Store# 08267, SUNSET & 87
 Starbucks:ef481081487264,Starbucks,"shift supervisor - Store# 08269, LAKE MARY BLVD & RHINEHART",2026-10-25,2026-10-27
 Starbucks:ef481082486393,Starbucks,"shift supervisor - Store# 08271, IL VILLAGIO",2026-12-15,2026-12-16
 Starbucks:ef481082487350,Starbucks,"shift supervisor - Store# 08272, EDWARDS MILL RD & DURALEIGH RD",2026-12-15,2026-12-16
+Starbucks:ef481082712634,Starbucks,"shift supervisor - Store# 08276, BROOKHAVEN",2026-12-23,2026-12-24
 Starbucks:ef481082488305,Starbucks,"shift supervisor - Store# 08277, SHOPPE OF CARROLLWOOD",2026-12-15,2026-12-16
 Starbucks:ef481082685412,Starbucks,"shift supervisor - Store# 08279, WILLA SPRINGS",2026-12-22,2026-12-23
 Starbucks:ef481082486564,Starbucks,"shift supervisor - Store# 08281, TRADE CENTER",2026-12-15,2026-12-16
@@ -54081,6 +54225,7 @@ Starbucks:ef481082486971,Starbucks,"shift supervisor - Store# 08641, QUAIL HILL 
 Starbucks:ef481082487216,Starbucks,"shift supervisor - Store# 08643, LANDER & LINWOOD",2026-12-15,2026-12-16
 Starbucks:ef481082487276,Starbucks,"shift supervisor - Store# 08644, WETHERSFIELD RTE. 99 & MILL ST.",2026-12-15,2026-12-16
 Starbucks:ef481082487319,Starbucks,"shift supervisor - Store# 08647, 8012 NW 154TH ST",2026-12-15,2026-12-16
+Starbucks:ef481082712590,Starbucks,"shift supervisor - Store# 08648, DYKES RD & MIRAMAR PARKWAY",2026-12-23,2026-12-24
 Starbucks:ef481082487227,Starbucks,"shift supervisor - Store# 08652, GIBSON & PALOMAS",2026-12-15,2026-12-16
 Starbucks:ef481082486321,Starbucks,"shift supervisor - Store# 08653, MASONIC AND GRATIOT",2026-12-15,2026-12-16
 Starbucks:ef481082486114,Starbucks,"shift supervisor - Store# 08656, 32ND & BELL",2026-12-15,2026-12-16
@@ -54091,6 +54236,7 @@ Starbucks:ef481082487235,Starbucks,"shift supervisor - Store# 08664, MONTROSE-HW
 Starbucks:ef481082486168,Starbucks,"shift supervisor - Store# 08666, 20TH & E",2026-12-15,2026-12-16
 Starbucks:ef481082052734,Starbucks,"shift supervisor - Store# 08667, EVANSTON-CRAWFORD",2026-11-22,2026-11-23
 Starbucks:ef481082487207,Starbucks,"shift supervisor - Store# 08668, HOLLAND",2026-12-15,2026-12-16
+Starbucks:ef481082712615,Starbucks,"shift supervisor - Store# 08670, SUNSHINE & CAMPBELL",2026-12-23,2026-12-24
 Starbucks:ef481082486065,Starbucks,"shift supervisor - Store# 08677, LONGMONT-I-25 & HWY 119",2026-12-15,2026-12-16
 Starbucks:ef481082486506,Starbucks,"shift supervisor - Store# 08679, KALAMAZOO - WEST MAIN",2026-12-15,2026-12-16
 Starbucks:ef481082486919,Starbucks,"shift supervisor - Store# 08680, MACARTHUR & RANCHVIEW",2026-12-15,2026-12-16
@@ -54300,6 +54446,7 @@ Starbucks:ef481082090885,Starbucks,"shift supervisor - Store# 09438, MT. LAUREL 
 Starbucks:ef481082091278,Starbucks,"shift supervisor - Store# 09440, SANDUSKY",2026-11-24,2026-11-25
 Starbucks:ef481082091412,Starbucks,"shift supervisor - Store# 09441, MONACA",2026-11-24,2026-11-25
 Starbucks:ef481082052350,Starbucks,"shift supervisor - Store# 09447, 1144 ELLIOTT AVE WEST",2026-11-22,2026-11-23
+Starbucks:ef481082712618,Starbucks,"shift supervisor - Store# 09448, 1410 PLAZA WAY",2026-12-23,2026-12-24
 Starbucks:ef481082092989,Starbucks,"shift supervisor - Store# 09449, TATUM & ROSE GARDEN",2026-11-24,2026-11-25
 Starbucks:ef481082091320,Starbucks,"shift supervisor - Store# 09450, 99TH & CAMELBACK",2026-11-24,2026-11-25
 Starbucks:ef481082091799,Starbucks,"shift supervisor - Store# 09452, BEVERLY & NORWALK",2026-11-24,2026-11-25
@@ -54734,6 +54881,7 @@ Starbucks:ef481081931967,Starbucks,"shift supervisor - Store# 11784, 475 S DIXIE
 Starbucks:ef481082486655,Starbucks,"shift supervisor - Store# 11794, SR 26 & I 65",2026-12-15,2026-12-16
 Starbucks:ef481082247312,Starbucks,"shift supervisor - Store# 11868, GAFFEY & 5TH, SAN PEDRO",2026-12-03,2026-12-04
 Starbucks:ef481082249281,Starbucks,"shift supervisor - Store# 11895, BALBOA & KNOLLWOOD, GRANADA HILLS",2026-12-03,2026-12-04
+Starbucks:ef481082712619,Starbucks,"shift supervisor - Store# 11900, N. FIRST & OLD BAYSHORE - SAN JOSE",2026-12-23,2026-12-24
 Starbucks:ef481082051888,Starbucks,"shift supervisor - Store# 11928, FRANKLIN LAKES",2026-11-22,2026-11-23
 Starbucks:ef481082685421,Starbucks,"shift supervisor - Store# 11937, CLARKS SUMMIT",2026-12-22,2026-12-23
 Starbucks:ef481082052499,Starbucks,"shift supervisor - Store# 11965, MOUNT AIRY SHOPPING CENTER",2026-11-22,2026-11-23
@@ -54904,6 +55052,7 @@ Starbucks:ef481082052530,Starbucks,"shift supervisor - Store# 22423, WELLS & SCO
 Starbucks:ef481082012871,Starbucks,"shift supervisor - Store# 22477, OLYMPIC & SOTO",2026-11-21,2026-11-22
 Starbucks:ef481082248979,Starbucks,"shift supervisor - Store# 22479, HWY 423 & 720",2026-12-03,2026-12-04
 Starbucks:ef481082188165,Starbucks,"shift supervisor - Store# 22559, FM 544 & WOODBRIDGE PARKWAY",2026-11-30,2026-12-02
+Starbucks:ef481082712609,Starbucks,"shift supervisor - Store# 22603, HWY 97 & SAND SPRINGS EXPWY",2026-12-23,2026-12-24
 Starbucks:ef481082113614,Starbucks,"shift supervisor - Store# 22639, ABERDEEN HWY 12",2026-11-25,2026-11-26
 Starbucks:ef481082051951,Starbucks,"shift supervisor - Store# 22828, MURFREESBORO MEMORIAL",2026-11-22,2026-11-23
 Starbucks:ef481082051981,Starbucks,"shift supervisor - Store# 22949, 200 NORTH MICHIGAN AVENUE",2026-11-22,2026-11-23
@@ -55390,6 +55539,7 @@ Starbucks:ef481082247265,Starbucks,"shift supervisor - Store# 57788, HWY S & GRE
 Starbucks:ef481082249490,Starbucks,"shift supervisor - Store# 57789, MAIN AND MONTVIEW",2026-12-03,2026-12-04
 Starbucks:ef481082247217,Starbucks,"shift supervisor - Store# 57790, HIGHWAY 421 AND STONECREST OAKS",2026-12-03,2026-12-04
 Starbucks:ef481082246950,Starbucks,"shift supervisor - Store# 57794, NE 175TH & 140TH AVE - WOODINVILLE",2026-12-03,2026-12-04
+Starbucks:ef481082712600,Starbucks,"shift supervisor - Store# 57812, WEST 7TH STREET AND DAVERN",2026-12-23,2026-12-24
 Starbucks:ef481082249317,Starbucks,"shift supervisor - Store# 57818, HIGHWAY 153 AND 3 BRIDGES",2026-12-03,2026-12-04
 Starbucks:ef481081812270,Starbucks,"shift supervisor - Store# 57881, COULTER & PENNSYLVANIA",2026-11-10,2026-11-11
 Starbucks:ef481082246862,Starbucks,"shift supervisor - Store# 57882, 17TH & HOSPITAL",2026-12-03,2026-12-04
@@ -55657,6 +55807,7 @@ Starbucks:ef481082247665,Starbucks,"shift supervisor - Store# 62083, US HWY 27 &
 Starbucks:ef481082250375,Starbucks,"shift supervisor - Store# 62118, W BASELINE AND LOOP 202",2026-12-03,2026-12-04
 Starbucks:ef481082247306,Starbucks,"shift supervisor - Store# 62155, HANCOCK AVE. & LOS ALAMOS RD.",2026-12-03,2026-12-04
 Starbucks:ef481082247914,Starbucks,"shift supervisor - Store# 62163, I-26 AND HWY 601",2026-12-03,2026-12-04
+Starbucks:ef481082712602,Starbucks,"shift supervisor - Store# 62164, I-95 AND HIGHWAY 6",2026-12-23,2026-12-24
 Starbucks:ef481082248903,Starbucks,"shift supervisor - Store# 62184, HWY 67 & MAIN",2026-12-03,2026-12-04
 Starbucks:ef481082247251,Starbucks,"shift supervisor - Store# 62187, 183 & ESTERS",2026-12-03,2026-12-04
 Starbucks:ef481082247103,Starbucks,"shift supervisor - Store# 62189, LOOP 323 AND HWY 31",2026-12-03,2026-12-04
@@ -56248,6 +56399,7 @@ Starbucks:ef481081721868,Starbucks,"shift supervisor - Store# 87494, HWY 271 & N
 Starbucks:ef481081764437,Starbucks,"shift supervisor - Store# 87777, COUNTY LINE & HARDIMAN RD",2026-11-08,2026-11-09
 Starbucks:ef481082303374,Starbucks,"shift supervisor - Store# 87901, MONTE VISTA & ARROW ROUTE",2026-12-07,2026-12-08
 Starbucks:ef481082685364,Starbucks,"shift supervisor - Store# 88042, 10TH ST  & AUBURN (THE DISTRICT)",2026-12-22,2026-12-23
+Starbucks:ef481082698117,Starbucks,"shift supervisor - Store# 91245, HARDING PIKE & WHITE BRIDGE RD",2026-12-23,2026-12-24
 Starbucks:ef481078371802,Starbucks,"software engineer sr - ST; Seattle, WA",2026-10-27,2026-10-28
 Starbucks:ef481082287190,Starbucks,"software quality assurance analyst II (Web & Mobile) - Nashville, TN",2026-12-07,2026-12-08
 Starbucks:ef481081969628,Starbucks,"sourcing manager, Bakery (Nashville, TN)",2026-11-30,2026-12-01
@@ -56417,6 +56569,7 @@ Starbucks:ef481082453964,Starbucks,"store manager, Boynton Beach, FL",2026-12-15
 Starbucks:ef481081330664,Starbucks,"store manager, Brainerd/Baxter, MN",2026-10-15,2026-10-16
 Starbucks:ef481081291027,Starbucks,"store manager, Branford, CT",2026-11-23,2026-11-23
 Starbucks:ef481082071762,Starbucks,"store manager, Branson, MO",2026-11-24,2026-11-24
+Starbucks:ef481082714317,Starbucks,"store manager, Brookfield, Pewaukee, Sussex, WI",2026-12-24,2026-12-24
 Starbucks:ef481080166338,Starbucks,"store manager, Brookfield/Tosa, WI",2026-10-16,2026-10-16
 Starbucks:ef481082464309,Starbucks,"store manager, Brookings",2026-12-15,2026-12-16
 Starbucks:ef481080429514,Starbucks,"store manager, Brooklyn, NY",2026-10-22,2026-10-23
@@ -56548,6 +56701,7 @@ Starbucks:ef481081914845,Starbucks,"store manager, Gaylord/Petoskey, MI.",2026-1
 Starbucks:ef481082464319,Starbucks,"store manager, Geneseo, NY",2026-12-15,2026-12-16
 Starbucks:ef481081779362,Starbucks,"store manager, Georgetown, Round Rock",2026-11-15,2026-11-15
 Starbucks:ef481081385353,Starbucks,"store manager, Glen Allen, Ashland",2026-10-20,2026-10-21
+Starbucks:ef481082695663,Starbucks,"store manager, Glendale",2026-12-23,2026-12-24
 Starbucks:ef481081935310,Starbucks,"store manager, Glenview, IL",2026-11-18,2026-11-18
 Starbucks:ef481082446962,Starbucks,"store manager, Golden Valley, MN",2026-12-15,2026-12-16
 Starbucks:ef481081354537,Starbucks,"store manager, Grand Rapids, MI.",2026-10-16,2026-10-17
@@ -56592,6 +56746,7 @@ Starbucks:ef481081745367,Starbucks,"store manager, Inglewood, Culver City, Bever
 Starbucks:ef481081354400,Starbucks,"store manager, Iowa City",2026-10-16,2026-10-17
 Starbucks:ef481079407976,Starbucks,"store manager, Jackson, OH",2026-10-30,2026-10-31
 Starbucks:ef481081614957,Starbucks,"store manager, Jacksonville, FL",2026-10-30,2026-10-31
+Starbucks:ef481082182591,Starbucks,"store manager, Jacksonville, FL",2026-12-23,2026-12-24
 Starbucks:ef481081683579,Starbucks,"store manager, Jasper, IN",2026-11-03,2026-11-04
 Starbucks:ef481082054437,Starbucks,"store manager, Jefferson City, MO",2026-11-23,2026-11-23
 Starbucks:ef481082174144,Starbucks,"store manager, Jeffersonville, IN",2026-12-01,2026-12-01
@@ -58722,9 +58877,12 @@ UL Solutions:or11596,UL Solutions,Engineer,2026-12-04,2026-12-05
 UL Solutions:or11681,UL Solutions,Engineer,2026-12-04,2026-12-04
 UL Solutions:or11779,UL Solutions,Engineer,2026-12-16,2026-12-16
 UL Solutions:or11780,UL Solutions,Engineer,2026-12-16,2026-12-16
+UL Solutions:or11818,UL Solutions,Engineer  (m/f/d) – Load Calculation (On- & Offshore),2026-12-23,2026-12-24
 UL Solutions:or11547,UL Solutions,Engineer (CMIT-PCB),2026-11-23,2026-11-23
 UL Solutions:or11024,UL Solutions,Engineer (Campus/2027 Fresh Graduates),2026-10-09,2026-10-16
+UL Solutions:or11820,UL Solutions,Engineer (m/f/i) -  Wind Turbine Testing,2026-12-23,2026-12-24
 UL Solutions:or11025,UL Solutions,Engineer (校招/2027 Fresh Graduates),2026-10-09,2026-10-16
+UL Solutions:or11848,UL Solutions,Engineer (灭火/消防）,2026-12-24,2026-12-24
 UL Solutions:or11244,UL Solutions,Engineer - Electric Meters,2026-11-10,2026-11-10
 UL Solutions:or11385,UL Solutions,Engineer - Electrical Distribution (Medium Voltage),2026-11-10,2026-11-10
 UL Solutions:or11254,UL Solutions,Engineer - Engineered Materials,2026-10-16,2026-10-16
@@ -58747,9 +58905,11 @@ UL Solutions:or11482,UL Solutions,Engineer Project Associate  (阀门/管接件�
 UL Solutions:or11767,UL Solutions,Engineer Project Associate (Built Environment),2026-12-19,2026-12-19
 UL Solutions:or11341,UL Solutions,Engineer Project Associate (PLC/开关电源）,2026-10-26,2026-10-26
 UL Solutions:or11540,UL Solutions,Engineer Project Associate (阀门/管接件）,2026-11-23,2026-11-23
+UL Solutions:or10899,UL Solutions,Engineer Project Associate (電控盤與機械設備),2026-12-23,2026-12-24
 UL Solutions:or11478,UL Solutions,Engineer Project Associate - Automotive Batteries,2026-11-13,2026-11-13
 UL Solutions:or11463,UL Solutions,Engineer Project Associate - Circuit Protection,2026-11-13,2026-11-13
 UL Solutions:or11546,UL Solutions,Engineer Project Associate - Fire Containment,2026-11-18,2026-11-18
+UL Solutions:or9890,UL Solutions,Engineer Project Associate - Fire Suppression Products,2026-12-22,2026-12-24
 UL Solutions:or11219,UL Solutions,Engineer Project Associate - IT/AV,2026-10-13,2026-10-15
 UL Solutions:or11044,UL Solutions,Engineer Project Associate - LV Switchgear,2026-11-05,2026-11-05
 UL Solutions:or11407,UL Solutions,Engineer Project Associate -储能咨询,2026-11-02,2026-11-02
@@ -58776,6 +58936,7 @@ UL Solutions:or11252,UL Solutions,Facilities Engineer - Northbrook,2026-10-16,20
 UL Solutions:or11684,UL Solutions,Facilities Engineer II,2026-12-07,2026-12-08
 UL Solutions:or11249,UL Solutions,Field Engineer,2026-10-20,2026-10-20
 UL Solutions:or11592,UL Solutions,Field Engineer,2026-11-25,2026-11-25
+UL Solutions:or11811,UL Solutions,Field Engineer,2026-12-22,2026-12-24
 UL Solutions:or11723,UL Solutions,"Field Engineer -  Tacoma, WA",2026-12-15,2026-12-16
 UL Solutions:or11246,UL Solutions,"Field Engineer -  Tampa, FL",2026-10-15,2026-10-16
 UL Solutions:or11807,UL Solutions,Field Engineer Fire Equipment -  Chicagoland Area,2026-12-21,2026-12-22
@@ -58791,6 +58952,7 @@ UL Solutions:or10685,UL Solutions,Global Cybersecurity Compliance Analyst (ISO A
 UL Solutions:or11435,UL Solutions,Global EMC Operations & Strategy Manager,2026-11-30,2026-12-01
 UL Solutions:or11577,UL Solutions,Global Market Access Manager - Product Certification,2026-11-23,2026-11-23
 UL Solutions:or11452,UL Solutions,Global Market Access Solutions Manager,2026-11-12,2026-11-12
+UL Solutions:or11836,UL Solutions,Global Payroll Director,2026-12-23,2026-12-24
 UL Solutions:or10202,UL Solutions,HR Operations Specialist,2026-10-15,2026-10-15
 UL Solutions:or11355,UL Solutions,HVAC Laboratory Technician - (2nd Shift),2026-11-12,2026-11-13
 UL Solutions:or11374,UL Solutions,HVAC Laboratory Technician - (2nd Shift),2026-11-13,2026-11-13
@@ -58839,6 +59001,7 @@ UL Solutions:or11058,UL Solutions,Laboratory Apprentice (Door Hardware_ - Level 
 UL Solutions:or11095,UL Solutions,Laboratory Assistant,2026-12-11,2026-12-12
 UL Solutions:or11711,UL Solutions,Laboratory Assistant,2026-12-11,2026-12-12
 UL Solutions:or11713,UL Solutions,Laboratory Assistant,2026-12-11,2026-12-12
+UL Solutions:or11829,UL Solutions,Laboratory Assistant,2026-12-23,2026-12-24
 UL Solutions:or11633,UL Solutions,Laboratory Assistant (Material Lab) - Temp,2026-11-30,2026-12-01
 UL Solutions:or11298,UL Solutions,Laboratory Chemist (ID Lab),2026-10-28,2026-10-28
 UL Solutions:or10835,UL Solutions,Laboratory Engineer,2026-11-12,2026-11-12
@@ -58866,6 +59029,7 @@ UL Solutions:or11466,UL Solutions,Laboratory Technician,2026-11-11,2026-11-11
 UL Solutions:or11613,UL Solutions,Laboratory Technician,2026-11-26,2026-11-26
 UL Solutions:or11627,UL Solutions,Laboratory Technician,2026-11-26,2026-11-26
 UL Solutions:or11682,UL Solutions,Laboratory Technician,2026-12-09,2026-12-10
+UL Solutions:or11862,UL Solutions,Laboratory Technician,2026-12-24,2026-12-24
 UL Solutions:or9933,UL Solutions,Laboratory Technician,2026-10-19,2026-10-20
 UL Solutions:or11774,UL Solutions,Laboratory Technician - 2nd Shift,2026-12-15,2026-12-16
 UL Solutions:or11075,UL Solutions,Laboratory Technician Apprentice - Process Automation,2026-12-11,2026-12-12
@@ -58920,6 +59084,7 @@ UL Solutions:or11480,UL Solutions,Project Engineer,2026-11-12,2026-11-12
 UL Solutions:or11563,UL Solutions,Project Engineer,2026-11-26,2026-11-26
 UL Solutions:or11601,UL Solutions,Project Engineer,2026-11-26,2026-11-26
 UL Solutions:or11639,UL Solutions,Project Engineer,2026-12-02,2026-12-02
+UL Solutions:or11817,UL Solutions,Project Engineer,2026-12-23,2026-12-24
 UL Solutions:or11509,UL Solutions,Project Engineer (CMIT: Power & Batteries),2026-11-23,2026-11-23
 UL Solutions:or11510,UL Solutions,Project Engineer (CMIT: Power & Batteries),2026-11-23,2026-11-23
 UL Solutions:or11322,UL Solutions,Project Engineer (Electronic Controls),2026-10-23,2026-10-23
@@ -59004,6 +59169,7 @@ UL Solutions:or10689,UL Solutions,Sample Handler,2026-12-17,2026-12-17
 UL Solutions:or11320,UL Solutions,Sample Handler,2026-10-26,2026-10-26
 UL Solutions:or11838,UL Solutions,Sample Handler,2026-12-22,2026-12-22
 UL Solutions:or11775,UL Solutions,Scrum Master and Test Lead,2026-12-21,2026-12-21
+UL Solutions:or11725,UL Solutions,Seasonal Wireless Testing Technician,2026-12-23,2026-12-24
 UL Solutions:or11234,UL Solutions,Senior Accountant - Accounting Integration,2026-10-14,2026-10-15
 UL Solutions:or11353,UL Solutions,Senior Accountant - Fixed Asset & Lease,2026-10-27,2026-10-28
 UL Solutions:or11658,UL Solutions,Senior Accountant - General Ledger & Intercompany,2026-12-10,2026-12-11
@@ -59042,6 +59208,7 @@ UL Solutions:or11208,UL Solutions,Senior Laboratory Assistant,2026-10-13,2026-10
 UL Solutions:or11209,UL Solutions,Senior Laboratory Assistant,2026-10-13,2026-10-15
 UL Solutions:or11210,UL Solutions,Senior Laboratory Assistant,2026-10-13,2026-10-15
 UL Solutions:or11211,UL Solutions,Senior Laboratory Assistant,2026-10-13,2026-10-15
+UL Solutions:or11813,UL Solutions,Senior Laboratory Assistant,2026-12-22,2026-12-24
 UL Solutions:or11220,UL Solutions,Senior Laboratory Assistant (Hazloc Lab),2026-10-18,2026-10-19
 UL Solutions:or11296,UL Solutions,Senior Laboratory Assistant (ID Lab),2026-11-20,2026-11-20
 UL Solutions:or11297,UL Solutions,Senior Laboratory Assistant (ID Lab),2026-11-23,2026-11-23
@@ -59083,6 +59250,7 @@ UL Solutions:or11329,UL Solutions,"Senior Sales Executive, TIC -消费电子&网
 UL Solutions:or11275,UL Solutions,Senior Sales Executives - Wire & Cable/Material & Plastic Industries,2026-10-28,2026-10-28
 UL Solutions:or11530,UL Solutions,"Senior Sales Manager, Software",2026-11-25,2026-11-25
 UL Solutions:or11646,UL Solutions,Senior Simulation Engineer - CFD/Thermal - Li-Ion Battery Products,2026-12-16,2026-12-16
+UL Solutions:or10108,UL Solutions,Senior Social Compliance Auditor -United States,2026-12-22,2026-12-24
 UL Solutions:or11634,UL Solutions,Senior Software Engineer,2026-12-15,2026-12-16
 UL Solutions:or11654,UL Solutions,Senior Software Engineer,2026-12-15,2026-12-16
 UL Solutions:or11171,UL Solutions,Senior Staff Engineer,2026-10-14,2026-10-15
@@ -59109,6 +59277,7 @@ UL Solutions:or11604,UL Solutions,Team Leader - Global Market Access,2026-12-03,
 UL Solutions:or10418,UL Solutions,Test Technician - Automotive Batteries,2026-12-02,2026-12-03
 UL Solutions:or11746,UL Solutions,Test Technician - Automotive Batteries,2026-12-17,2026-12-17
 UL Solutions:or11661,UL Solutions,Total Reward Manager (Fixed Term),2026-12-15,2026-12-16
+UL Solutions:or11442,UL Solutions,Treasury Analyst,2026-12-23,2026-12-24
 UL Solutions:or11206,UL Solutions,University of Central Lancashire – Graduate & Internship Opportunities | Register Your Interest,2026-10-21,2026-10-22
 UL Solutions:or11306,UL Solutions,University of Portsmouth – Graduate & Internship Opportunities | Register Your Interest,2026-10-22,2026-10-22
 UL Solutions:or11759,UL Solutions,"Vice President, Investor Relations",2026-12-14,2026-12-15
@@ -59230,6 +59399,7 @@ Via:gh8887538002,Via,Hub Manager (German-speaking),2026-10-14,2026-10-14
 Via:gh8887539002,Via,Hub Manager (m/w/d),2026-10-14,2026-10-14
 Via:gh8502462002,Via,Implementation Associate,2026-04-10,2026-11-09
 Via:gh8514694002,Via,Incident Management Team Lead,2026-04-20,2026-10-14
+Via:gh6229099002,Via,Information Technology Support Engineer,2022-06-23,2026-12-24
 Via:gh8895610002,Via,Launch Associate Principal,2026-10-23,2026-10-24
 Via:gh8894256002,Via,Launch Operations Associate Principal,2026-10-16,2026-10-16
 Via:gh8610540002,Via,Launch Operations Principal,2026-06-26,2026-10-14
@@ -59253,6 +59423,10 @@ Via:gh8817695002,Via,"Operations Manager, AV Projects",2026-09-17,2026-10-14
 Via:gh8821405002,Via,"Operations Manager, AV Projects",2026-09-18,2026-10-14
 Via:gh8725977002,Via,"Operations Manager, Via Student Transit",2026-08-18,2026-10-14
 Via:gh8923130002,Via,Partner Delivery Engineer,2026-10-29,2026-10-29
+Via:gh8999397002,Via,"Partner Enablement Manager, Remix",2026-12-24,2026-12-24
+Via:gh8999405002,Via,"Partner Enablement Manager, Remix",2026-12-24,2026-12-24
+Via:gh8999606002,Via,"Partner Enablement Manager, Remix",2026-12-24,2026-12-24
+Via:gh8999607002,Via,"Partner Enablement Manager, Remix",2026-12-24,2026-12-24
 Via:gh8968633002,Via,"Partner Success Director, Southeast",2026-12-07,2026-12-08
 Via:gh8078169002,Via,Partner Success Manager,2025-07-16,2026-10-14
 Via:gh8879116002,Via,Partner Success Manager,2026-10-08,2026-10-14
@@ -59276,6 +59450,8 @@ Via:gh8656248002,Via,Performance Marketing Principal,2026-07-29,2026-10-14
 Via:gh8990198002,Via,Platform Team Lead,2026-12-17,2026-12-17
 Via:gh8585306002,Via,Principal Account Manager,2026-06-16,2026-10-14
 Via:gh8782310002,Via,"Principal Product Designer, Transit Operations",2026-09-03,2026-10-14
+Via:gh8999718002,Via,Principal Product Manager,2026-12-24,2026-12-24
+Via:gh8999719002,Via,Principal Product Manager,2026-12-24,2026-12-24
 Via:gh8881478002,Via,Product Support & Operations Specialist,2026-10-09,2026-10-14
 Via:gh8844839002,Via,Proposal Coordinator,2026-09-25,2026-10-14
 Via:gh8617658002,Via,Proposal Enablement Associate,2026-07-02,2026-10-14
@@ -59488,6 +59664,7 @@ Zoox:lvd6b1e528-9f98-4058-933c-5db49ccccb08,Zoox,Machine Learning Engineer - Pla
 Zoox:lv06f146c2-25f6-40fd-8393-4f92ce518929,Zoox,Machine Learning Engineer - Vision Foundation Models,2026-10-27,2026-10-29
 Zoox:lv2d73563c-8039-4d1b-844c-3953259ba6b1,Zoox,"Machine Learning Engineer, 3D Simulation",2024-06-10,2026-11-10
 Zoox:lv8714ca37-74ad-4cf5-8f08-c80cd3df7215,Zoox,Manager - Model Evaluation,2026-09-14,2026-10-14
+Zoox:lvd5c44595-b467-488b-b9dc-7767724df3de,Zoox,Manager of Brand & Storytelling,2026-12-23,2026-12-24
 Zoox:lv6727ef94-9a4b-4275-95c1-863ba7723364,Zoox,"Manager, City Operations",2026-05-06,2026-10-14
 Zoox:lvfc0e28a6-99ba-4298-80b4-a62986363dae,Zoox,"Manager, Enterprise Applications",2026-01-28,2026-10-14
 Zoox:lv11f3d5cc-be0c-492f-97b8-29358bd5a057,Zoox,"Manager, Fleet Operations Training",2026-09-02,2026-10-14
@@ -59572,6 +59749,7 @@ Zoox:lv8c5a323a-42be-4ec0-982d-cf72d7d0efee,Zoox,Senior Land Use & Entitlements 
 Zoox:lv240ae92f-51ec-4d32-a0a4-3d4669508e3d,Zoox,Senior Machine Learning  Engineer - Perception 3D Segmentation,2026-07-17,2026-10-14
 Zoox:lv2f65fc0e-16f1-48a9-b34d-5ca5dcf76800,Zoox,Senior Machine Learning Engineer - Perception,2025-05-20,2026-10-14
 Zoox:lv40a0ff29-6701-4c82-a5eb-afb69682b6c6,Zoox,"Senior Manager, Contingent Workforce & Travel",2026-10-28,2026-10-29
+Zoox:lv62099f6a-134c-416c-805f-ba37e47c24a8,Zoox,"Senior Manager, High Voltage Battery Design",2026-12-23,2026-12-24
 Zoox:lv34dc14a8-80d6-4763-86e5-94287b64d5c7,Zoox,"Senior Manager, Network Engineering & Infrastructure",2026-05-22,2026-10-14
 Zoox:lv28a74ce9-92f3-4280-b6a7-730e7ffee5b2,Zoox,"Senior Manager, Perception",2026-02-12,2026-10-14
 Zoox:lv354121d1-018e-43fa-87a3-f29baf107d6f,Zoox,"Senior Manager, Perception Data",2026-09-23,2026-10-14
@@ -59740,6 +59918,7 @@ Zoox:lvacaafc9a-486d-4045-80d7-12b09e39330e,Zoox,Staff Data Scientist - Behavior
 Zoox:lveb2177de-ca5e-43de-9e70-e2b597747f9d,Zoox,Staff Electrical Architecture System Engineer,2026-08-20,2026-10-14
 Zoox:lv89518ce8-5b07-4750-90c9-4988e27daa3c,Zoox,Staff Energy Engineer,2026-10-06,2026-10-14
 Zoox:lv9f30b1a9-9637-431b-ad46-83ba696108bd,Zoox,Staff Logistics Engineer,2026-10-07,2026-10-14
+Zoox:lvb0aa386c-d380-456b-9898-3a98d4a73bfb,Zoox,"Staff Marketing Manager, Content Storytelling Job Description",2026-12-23,2026-12-24
 Zoox:lv9945ef61-1c15-4cf1-9734-b65944c73757,Zoox,Staff Network Security Architect,2026-06-03,2026-10-14
 Zoox:lv986356fb-ae25-4ddc-bdb5-c72f08f9b505,Zoox,"Staff Restraints Engineer, Trim and Lighting",2026-12-07,2026-12-11
 Zoox:lv25cff65a-c3bc-4789-a9fb-dedf773b7ea7,Zoox,Staff ServiceNow Platform Engineer,2026-07-15,2026-10-14
